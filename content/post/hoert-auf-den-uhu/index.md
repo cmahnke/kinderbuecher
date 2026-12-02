@@ -26,6 +26,7 @@ params:
 outputs:
 - html
 - iiif-manifest
+- mets
 description: '"Hört auf den Uhu! ein Bilderbuch für klein und groß" illustriert von Fritz Schröder, erschienen ca. 1955 bei Die Landwerbung, Hamburg. <a class="worldcat" href="http://www.worldcat.org/oclc/931603776">&nbsp;</a>'
 tags:
   - 1955

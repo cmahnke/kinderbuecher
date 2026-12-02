@@ -31,6 +31,7 @@ params:
 outputs:
 - html
 - iiif-manifest
+- mets
 tags:
   - 1953
   - BRD

@@ -31,6 +31,7 @@ tags:
 outputs:
 - html
 - iiif-manifest
+- mets
 resources:
 - src: "front.jpg"
   name: front

@@ -33,6 +33,7 @@ params:
 outputs:
 - html
 - iiif-manifest
+- mets
 description: '"Marx und Engels" von Ekkes, herausgegeben 1969 von der Deutsche Kommunistische Partei. Bezirk Ruhr-Westfalen, Essen. <a class="worldcat" href="http://www.worldcat.org/oclc/251382859">&nbsp;</a>'
 tags:
   - 1969

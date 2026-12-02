@@ -39,6 +39,7 @@ params:
 outputs:
 - html
 - iiif-manifest
+- mets
 tags:
   - 1941
   - NS-Deutschland

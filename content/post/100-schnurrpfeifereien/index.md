@@ -229,6 +229,7 @@ aliases:
 outputs:
 - html
 - iiif-manifest
+- mets
 tags:
   - 1906
   - Deutsches Kaiserreich

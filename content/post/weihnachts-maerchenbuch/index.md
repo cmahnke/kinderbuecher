@@ -23,6 +23,7 @@ tags:
 outputs:
 - html
 - iiif-manifest
+- mets
 resources:
 - src: "front.jxl"
   name: front

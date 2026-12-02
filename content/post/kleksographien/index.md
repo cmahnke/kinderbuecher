@@ -34,6 +34,7 @@ params:
 outputs:
 - html
 - iiif-manifest
+- mets
 description: '"Kleksographien" von Justinus Kerner, erschienen nach 1857 bei der Deutsche Verlags-Anstalt, Stuttgart. <a class="worldcat" href="http://www.worldcat.org/oclc/602645173">&nbsp;</a>'
 tags:
   - 1890

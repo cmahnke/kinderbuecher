@@ -119,6 +119,7 @@ description: '"Quenottes et menottes" von Ernest D''Hervilly, illustriert von Ha
 outputs:
   - html
   - iiif-manifest
+  - mets
 tags:
   - 1890
   - Dritte Französische Republik

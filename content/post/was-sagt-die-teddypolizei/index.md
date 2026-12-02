@@ -18,6 +18,7 @@ params:
 outputs:
 - html
 - iiif-manifest
+- mets
 description: '"Was sagt die Teddypolizei? Augen auf in der Puppenstadt" von Rauthgundis von Freier und Günther Rohde, erschienen ca. 1960 bei Wildhagen, Hamburg. <a class="worldcat" href="http://www.worldcat.org/oclc/254386194">&nbsp;</a>'
 tags:
   - 1960

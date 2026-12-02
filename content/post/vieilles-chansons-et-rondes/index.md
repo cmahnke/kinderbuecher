@@ -77,6 +77,7 @@ params:
 outputs:
 - html
 - iiif-manifest
+- mets
 description: '"Vielles chansons pour les petits enfants" von Charles-Marie Widor und Louis Maurice Boutet de Monvel, erschienen ca. 1884 bei E. Plon, Nourrit et Cie., Paris. <a class="worldcat" href="http://www.worldcat.org/oclc/971014633">&nbsp;</a>'
 tags:
   - 1884

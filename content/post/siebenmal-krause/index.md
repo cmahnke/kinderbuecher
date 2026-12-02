@@ -32,6 +32,7 @@ params:
 outputs:
 - html
 - iiif-manifest
+- mets
 description: '"Siebenmal Krause - sieben fröhliche Geschichten von sieben fröhlichen Geschwistern" von 	Ilse Linck und Erika Walter, erschienen 1941 bei Stalling, Oldenburg. <a class="worldcat" href="http://www.worldcat.org/oclc/1068564426">&nbsp;</a>'
 tags:
   - 1941

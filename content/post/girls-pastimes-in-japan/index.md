@@ -74,6 +74,7 @@ params:
 outputs:
 - html
 - iiif-manifest
+- mets
 description: '"Girls'' pastimes in Japan." von Teijirou Takagi, herausgegeben ca. 1910 von Tamamura Photographic Studio, Kobe. <a class="worldcat" href="http://www.worldcat.org/oclc/672614691">&nbsp;</a>'
 tags:
   - 1910

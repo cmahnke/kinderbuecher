@@ -120,6 +120,7 @@ params:
 outputs:
 - html
 - iiif-manifest
+- mets
 description: '"Ein Fabelbuch" von Etzel und Ewers, erschienen 1901 bei A. Langen, München. <a class="worldcat" href="http://www.worldcat.org/oclc/459440697">&nbsp;</a>'
 tags:
   - 1901

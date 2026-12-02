@@ -52,6 +52,7 @@ params:
 outputs:
 - html
 - iiif-manifest
+- mets
 description: '"Kleines Volk" von Oskar Pletsch, erschienen ca. 1865 bei Wiedmann, Berlin. <a class="worldcat" href="http://www.worldcat.org/oclc/753582892">&nbsp;</a>'
 tags:
   - 1865

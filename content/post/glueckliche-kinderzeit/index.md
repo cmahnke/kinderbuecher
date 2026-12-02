@@ -122,6 +122,7 @@ params:
 outputs:
 - html
 - iiif-manifest
+- mets
 tags:
   - 1925
   - Weimarer Republik
