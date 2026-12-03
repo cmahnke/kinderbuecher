@@ -1,0 +1,256 @@
+<?xml version="1.0" encoding="utf-8"?>
+<mets:mets xmlns:mets="http://www.loc.gov/METS/"
+           xmlns:xlink="http://www.w3.org/1999/xlink"
+           xmlns:mods="http://www.loc.gov/mods/v3"
+           xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+           xsi:schemaLocation="http://www.loc.gov/METS/ http://www.loc.gov/standards/mets/version112/mets.xsd http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-7.xsd"
+           OBJID="https://xn--kinderbcher-zhb.projektemacher.org/post/was-sagt-die-teddypolizei/"
+           LABEL="Was sagt die Teddypolizei?"
+           TYPE="monograph">
+  <mets:metsHdr CREATEDATE="2026-12-03T01:58:54Z" RECORDSTATUS="complete">
+    <mets:agent ROLE="CREATOR" TYPE="ORGANIZATION">
+      <mets:name>Kinderbücher</mets:name>
+    </mets:agent>
+    <mets:altRecordID TYPE="IIIF manifest">https://xn--kinderbcher-zhb.projektemacher.org/post/was-sagt-die-teddypolizei/manifest.json</mets:altRecordID>
+  </mets:metsHdr>
+  <mets:dmdSec ID="dmd-1">
+    <mets:mdWrap MDTYPE="MODS" MDTYPEVERSION="3.7">
+      <mets:xmlData>
+        <mods:mods version="3.7">
+          <mods:titleInfo>
+            <mods:title>Was sagt die Teddypolizei?</mods:title>
+          </mods:titleInfo>
+          <mods:typeOfResource>text</mods:typeOfResource>
+          <mods:originInfo>
+            <mods:dateIssued keyDate="yes" encoding="w3cdtf">1960</mods:dateIssued>
+          </mods:originInfo>
+          <mods:language>
+            <mods:languageTerm type="code" authority="iso639-2b">ger</mods:languageTerm>
+          </mods:language>
+          <mods:abstract>&#34;Was sagt die Teddypolizei? Augen auf in der Puppenstadt&#34; von Rauthgundis von Freier und Günther Rohde, erschienen ca. 1960 bei Wildhagen, Hamburg.</mods:abstract>
+          <mods:relatedItem type="host">
+            <mods:titleInfo>
+              <mods:title>Kinderbücher</mods:title>
+            </mods:titleInfo>
+            <mods:identifier type="uri">https://xn--kinderbcher-zhb.projektemacher.org/</mods:identifier>
+          </mods:relatedItem>
+          <mods:identifier type="uri">https://xn--kinderbcher-zhb.projektemacher.org/post/was-sagt-die-teddypolizei/</mods:identifier>
+          <mods:recordInfo>
+            <mods:recordContentSource>Kinderbücher</mods:recordContentSource>
+            <mods:recordIdentifier>https://xn--kinderbcher-zhb.projektemacher.org/post/was-sagt-die-teddypolizei/</mods:recordIdentifier>
+          </mods:recordInfo>
+        </mods:mods>
+      </mets:xmlData>
+    </mets:mdWrap>
+  </mets:dmdSec>
+  <mets:fileSec>
+    <mets:fileGrp USE="DEFAULT">
+      <mets:file ID="file-front" MIMETYPE="image/jpeg" SEQ="1">
+        <mets:FLocat LOCTYPE="URL" xlink:href="https://static.projektemacher.org/kinderbuecher/post/was-sagt-die-teddypolizei/front/full/full/0/default.jpg"/>
+      </mets:file>
+      <mets:file ID="file-title" MIMETYPE="image/jpeg" SEQ="2">
+        <mets:FLocat LOCTYPE="URL" xlink:href="https://static.projektemacher.org/kinderbuecher/post/was-sagt-die-teddypolizei/page001/full/full/0/default.jpg"/>
+      </mets:file>
+      <mets:file ID="file-page002" MIMETYPE="image/jpeg" SEQ="3">
+        <mets:FLocat LOCTYPE="URL" xlink:href="https://static.projektemacher.org/kinderbuecher/post/was-sagt-die-teddypolizei/page002/full/full/0/default.jpg"/>
+      </mets:file>
+      <mets:file ID="file-page003" MIMETYPE="image/jpeg" SEQ="4">
+        <mets:FLocat LOCTYPE="URL" xlink:href="https://static.projektemacher.org/kinderbuecher/post/was-sagt-die-teddypolizei/page003/full/full/0/default.jpg"/>
+      </mets:file>
+      <mets:file ID="file-page004" MIMETYPE="image/jpeg" SEQ="5">
+        <mets:FLocat LOCTYPE="URL" xlink:href="https://static.projektemacher.org/kinderbuecher/post/was-sagt-die-teddypolizei/page004/full/full/0/default.jpg"/>
+      </mets:file>
+      <mets:file ID="file-page005" MIMETYPE="image/jpeg" SEQ="6">
+        <mets:FLocat LOCTYPE="URL" xlink:href="https://static.projektemacher.org/kinderbuecher/post/was-sagt-die-teddypolizei/page005/full/full/0/default.jpg"/>
+      </mets:file>
+      <mets:file ID="file-page006" MIMETYPE="image/jpeg" SEQ="7">
+        <mets:FLocat LOCTYPE="URL" xlink:href="https://static.projektemacher.org/kinderbuecher/post/was-sagt-die-teddypolizei/page006/full/full/0/default.jpg"/>
+      </mets:file>
+      <mets:file ID="file-page007" MIMETYPE="image/jpeg" SEQ="8">
+        <mets:FLocat LOCTYPE="URL" xlink:href="https://static.projektemacher.org/kinderbuecher/post/was-sagt-die-teddypolizei/page007/full/full/0/default.jpg"/>
+      </mets:file>
+      <mets:file ID="file-page008" MIMETYPE="image/jpeg" SEQ="9">
+        <mets:FLocat LOCTYPE="URL" xlink:href="https://static.projektemacher.org/kinderbuecher/post/was-sagt-die-teddypolizei/page008/full/full/0/default.jpg"/>
+      </mets:file>
+      <mets:file ID="file-page009" MIMETYPE="image/jpeg" SEQ="10">
+        <mets:FLocat LOCTYPE="URL" xlink:href="https://static.projektemacher.org/kinderbuecher/post/was-sagt-die-teddypolizei/page009/full/full/0/default.jpg"/>
+      </mets:file>
+      <mets:file ID="file-page010" MIMETYPE="image/jpeg" SEQ="11">
+        <mets:FLocat LOCTYPE="URL" xlink:href="https://static.projektemacher.org/kinderbuecher/post/was-sagt-die-teddypolizei/page010/full/full/0/default.jpg"/>
+      </mets:file>
+      <mets:file ID="file-page011" MIMETYPE="image/jpeg" SEQ="12">
+        <mets:FLocat LOCTYPE="URL" xlink:href="https://static.projektemacher.org/kinderbuecher/post/was-sagt-die-teddypolizei/page011/full/full/0/default.jpg"/>
+      </mets:file>
+      <mets:file ID="file-page012" MIMETYPE="image/jpeg" SEQ="13">
+        <mets:FLocat LOCTYPE="URL" xlink:href="https://static.projektemacher.org/kinderbuecher/post/was-sagt-die-teddypolizei/page012/full/full/0/default.jpg"/>
+      </mets:file>
+      <mets:file ID="file-page013" MIMETYPE="image/jpeg" SEQ="14">
+        <mets:FLocat LOCTYPE="URL" xlink:href="https://static.projektemacher.org/kinderbuecher/post/was-sagt-die-teddypolizei/page013/full/full/0/default.jpg"/>
+      </mets:file>
+      <mets:file ID="file-page014" MIMETYPE="image/jpeg" SEQ="15">
+        <mets:FLocat LOCTYPE="URL" xlink:href="https://static.projektemacher.org/kinderbuecher/post/was-sagt-die-teddypolizei/page014/full/full/0/default.jpg"/>
+      </mets:file>
+      <mets:file ID="file-page015" MIMETYPE="image/jpeg" SEQ="16">
+        <mets:FLocat LOCTYPE="URL" xlink:href="https://static.projektemacher.org/kinderbuecher/post/was-sagt-die-teddypolizei/page015/full/full/0/default.jpg"/>
+      </mets:file>
+      <mets:file ID="file-page016" MIMETYPE="image/jpeg" SEQ="17">
+        <mets:FLocat LOCTYPE="URL" xlink:href="https://static.projektemacher.org/kinderbuecher/post/was-sagt-die-teddypolizei/page016/full/full/0/default.jpg"/>
+      </mets:file>
+      <mets:file ID="file-page017" MIMETYPE="image/jpeg" SEQ="18">
+        <mets:FLocat LOCTYPE="URL" xlink:href="https://static.projektemacher.org/kinderbuecher/post/was-sagt-die-teddypolizei/page017/full/full/0/default.jpg"/>
+      </mets:file>
+      <mets:file ID="file-page018" MIMETYPE="image/jpeg" SEQ="19">
+        <mets:FLocat LOCTYPE="URL" xlink:href="https://static.projektemacher.org/kinderbuecher/post/was-sagt-die-teddypolizei/page018/full/full/0/default.jpg"/>
+      </mets:file>
+      <mets:file ID="file-page019" MIMETYPE="image/jpeg" SEQ="20">
+        <mets:FLocat LOCTYPE="URL" xlink:href="https://static.projektemacher.org/kinderbuecher/post/was-sagt-die-teddypolizei/page019/full/full/0/default.jpg"/>
+      </mets:file>
+      <mets:file ID="file-page020" MIMETYPE="image/jpeg" SEQ="21">
+        <mets:FLocat LOCTYPE="URL" xlink:href="https://static.projektemacher.org/kinderbuecher/post/was-sagt-die-teddypolizei/page020/full/full/0/default.jpg"/>
+      </mets:file>
+      <mets:file ID="file-page021" MIMETYPE="image/jpeg" SEQ="22">
+        <mets:FLocat LOCTYPE="URL" xlink:href="https://static.projektemacher.org/kinderbuecher/post/was-sagt-die-teddypolizei/page021/full/full/0/default.jpg"/>
+      </mets:file>
+      <mets:file ID="file-page022" MIMETYPE="image/jpeg" SEQ="23">
+        <mets:FLocat LOCTYPE="URL" xlink:href="https://static.projektemacher.org/kinderbuecher/post/was-sagt-die-teddypolizei/page022/full/full/0/default.jpg"/>
+      </mets:file>
+      <mets:file ID="file-page023" MIMETYPE="image/jpeg" SEQ="24">
+        <mets:FLocat LOCTYPE="URL" xlink:href="https://static.projektemacher.org/kinderbuecher/post/was-sagt-die-teddypolizei/page023/full/full/0/default.jpg"/>
+      </mets:file>
+      <mets:file ID="file-page024" MIMETYPE="image/jpeg" SEQ="25">
+        <mets:FLocat LOCTYPE="URL" xlink:href="https://static.projektemacher.org/kinderbuecher/post/was-sagt-die-teddypolizei/page024/full/full/0/default.jpg"/>
+      </mets:file>
+      <mets:file ID="file-page025" MIMETYPE="image/jpeg" SEQ="26">
+        <mets:FLocat LOCTYPE="URL" xlink:href="https://static.projektemacher.org/kinderbuecher/post/was-sagt-die-teddypolizei/page025/full/full/0/default.jpg"/>
+      </mets:file>
+      <mets:file ID="file-page026" MIMETYPE="image/jpeg" SEQ="27">
+        <mets:FLocat LOCTYPE="URL" xlink:href="https://static.projektemacher.org/kinderbuecher/post/was-sagt-die-teddypolizei/page026/full/full/0/default.jpg"/>
+      </mets:file>
+      <mets:file ID="file-page027" MIMETYPE="image/jpeg" SEQ="28">
+        <mets:FLocat LOCTYPE="URL" xlink:href="https://static.projektemacher.org/kinderbuecher/post/was-sagt-die-teddypolizei/page027/full/full/0/default.jpg"/>
+      </mets:file>
+      <mets:file ID="file-page028" MIMETYPE="image/jpeg" SEQ="29">
+        <mets:FLocat LOCTYPE="URL" xlink:href="https://static.projektemacher.org/kinderbuecher/post/was-sagt-die-teddypolizei/page028/full/full/0/default.jpg"/>
+      </mets:file>
+      <mets:file ID="file-page029" MIMETYPE="image/jpeg" SEQ="30">
+        <mets:FLocat LOCTYPE="URL" xlink:href="https://static.projektemacher.org/kinderbuecher/post/was-sagt-die-teddypolizei/page029/full/full/0/default.jpg"/>
+      </mets:file>
+      <mets:file ID="file-page030" MIMETYPE="image/jpeg" SEQ="31">
+        <mets:FLocat LOCTYPE="URL" xlink:href="https://static.projektemacher.org/kinderbuecher/post/was-sagt-die-teddypolizei/page030/full/full/0/default.jpg"/>
+      </mets:file>
+    </mets:fileGrp>
+  </mets:fileSec>
+  <mets:structMap TYPE="physical">
+    <mets:div TYPE="monograph" LABEL="Was sagt die Teddypolizei?" DMDID="dmd-1">
+      <mets:div TYPE="page" ID="phys-front" LABEL="Vorderansicht" ORDER="1">
+        <mets:fptr FILEID="file-front"/>
+      </mets:div>
+      <mets:div TYPE="page" ID="phys-title" LABEL="1" ORDER="2">
+        <mets:fptr FILEID="file-title"/>
+      </mets:div>
+      <mets:div TYPE="page" ID="phys-page002" LABEL="2" ORDER="3">
+        <mets:fptr FILEID="file-page002"/>
+      </mets:div>
+      <mets:div TYPE="page" ID="phys-page003" LABEL="3" ORDER="4">
+        <mets:fptr FILEID="file-page003"/>
+      </mets:div>
+      <mets:div TYPE="page" ID="phys-page004" LABEL="4" ORDER="5">
+        <mets:fptr FILEID="file-page004"/>
+      </mets:div>
+      <mets:div TYPE="page" ID="phys-page005" LABEL="5" ORDER="6">
+        <mets:fptr FILEID="file-page005"/>
+      </mets:div>
+      <mets:div TYPE="page" ID="phys-page006" LABEL="6" ORDER="7">
+        <mets:fptr FILEID="file-page006"/>
+      </mets:div>
+      <mets:div TYPE="page" ID="phys-page007" LABEL="7" ORDER="8">
+        <mets:fptr FILEID="file-page007"/>
+      </mets:div>
+      <mets:div TYPE="page" ID="phys-page008" LABEL="8" ORDER="9">
+        <mets:fptr FILEID="file-page008"/>
+      </mets:div>
+      <mets:div TYPE="page" ID="phys-page009" LABEL="9" ORDER="10">
+        <mets:fptr FILEID="file-page009"/>
+      </mets:div>
+      <mets:div TYPE="page" ID="phys-page010" LABEL="10" ORDER="11">
+        <mets:fptr FILEID="file-page010"/>
+      </mets:div>
+      <mets:div TYPE="page" ID="phys-page011" LABEL="11" ORDER="12">
+        <mets:fptr FILEID="file-page011"/>
+      </mets:div>
+      <mets:div TYPE="page" ID="phys-page012" LABEL="12" ORDER="13">
+        <mets:fptr FILEID="file-page012"/>
+      </mets:div>
+      <mets:div TYPE="page" ID="phys-page013" LABEL="13" ORDER="14">
+        <mets:fptr FILEID="file-page013"/>
+      </mets:div>
+      <mets:div TYPE="page" ID="phys-page014" LABEL="14" ORDER="15">
+        <mets:fptr FILEID="file-page014"/>
+      </mets:div>
+      <mets:div TYPE="page" ID="phys-page015" LABEL="15" ORDER="16">
+        <mets:fptr FILEID="file-page015"/>
+      </mets:div>
+      <mets:div TYPE="page" ID="phys-page016" LABEL="16" ORDER="17">
+        <mets:fptr FILEID="file-page016"/>
+      </mets:div>
+      <mets:div TYPE="page" ID="phys-page017" LABEL="17" ORDER="18">
+        <mets:fptr FILEID="file-page017"/>
+      </mets:div>
+      <mets:div TYPE="page" ID="phys-page018" LABEL="18" ORDER="19">
+        <mets:fptr FILEID="file-page018"/>
+      </mets:div>
+      <mets:div TYPE="page" ID="phys-page019" LABEL="19" ORDER="20">
+        <mets:fptr FILEID="file-page019"/>
+      </mets:div>
+      <mets:div TYPE="page" ID="phys-page020" LABEL="20" ORDER="21">
+        <mets:fptr FILEID="file-page020"/>
+      </mets:div>
+      <mets:div TYPE="page" ID="phys-page021" LABEL="21" ORDER="22">
+        <mets:fptr FILEID="file-page021"/>
+      </mets:div>
+      <mets:div TYPE="page" ID="phys-page022" LABEL="22" ORDER="23">
+        <mets:fptr FILEID="file-page022"/>
+      </mets:div>
+      <mets:div TYPE="page" ID="phys-page023" LABEL="23" ORDER="24">
+        <mets:fptr FILEID="file-page023"/>
+      </mets:div>
+      <mets:div TYPE="page" ID="phys-page024" LABEL="24" ORDER="25">
+        <mets:fptr FILEID="file-page024"/>
+      </mets:div>
+      <mets:div TYPE="page" ID="phys-page025" LABEL="25" ORDER="26">
+        <mets:fptr FILEID="file-page025"/>
+      </mets:div>
+      <mets:div TYPE="page" ID="phys-page026" LABEL="26" ORDER="27">
+        <mets:fptr FILEID="file-page026"/>
+      </mets:div>
+      <mets:div TYPE="page" ID="phys-page027" LABEL="27" ORDER="28">
+        <mets:fptr FILEID="file-page027"/>
+      </mets:div>
+      <mets:div TYPE="page" ID="phys-page028" LABEL="28" ORDER="29">
+        <mets:fptr FILEID="file-page028"/>
+      </mets:div>
+      <mets:div TYPE="page" ID="phys-page029" LABEL="29" ORDER="30">
+        <mets:fptr FILEID="file-page029"/>
+      </mets:div>
+      <mets:div TYPE="page" ID="phys-page030" LABEL="30" ORDER="31">
+        <mets:fptr FILEID="file-page030"/>
+      </mets:div>
+    </mets:div>
+  </mets:structMap>
+  <mets:structMap TYPE="logical">
+    <mets:div TYPE="monograph" LABEL="Was sagt die Teddypolizei?" DMDID="dmd-1">
+            <mets:div TYPE="chapter" LABEL="Umschlag">
+        <mets:mptr LOCTYPE="OTHER" OTHERLOCTYPE="#phys-front"/>
+      </mets:div>
+      <mets:div TYPE="chapter" LABEL="Liebe Jungen und Mädel!">
+        <mets:mptr LOCTYPE="OTHER" OTHERLOCTYPE="#phys-title"/>
+      </mets:div>
+      <mets:div TYPE="chapter" LABEL="Immerzu hört man von Kindern … (Beginn der Verserzählung)">
+        <mets:mptr LOCTYPE="OTHER" OTHERLOCTYPE="#phys-page002"/>
+      </mets:div>
+      <mets:div TYPE="chapter" LABEL="Verkehrszeichen-Tafel (Anhang mit Impressum)">
+        <mets:mptr LOCTYPE="OTHER" OTHERLOCTYPE="#phys-page030"/>
+      </mets:div>
+    </mets:div>
+  </mets:structMap>
+</mets:mets>

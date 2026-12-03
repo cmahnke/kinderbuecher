@@ -1,0 +1,1102 @@
+<?xml version="1.0" encoding="utf-8"?>
+<mets:mets xmlns:mets="http://www.loc.gov/METS/"
+           xmlns:xlink="http://www.w3.org/1999/xlink"
+           xmlns:mods="http://www.loc.gov/mods/v3"
+           xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+           xsi:schemaLocation="http://www.loc.gov/METS/ http://www.loc.gov/standards/mets/version112/mets.xsd http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-7.xsd"
+           OBJID="https://xn--kinderbcher-zhb.projektemacher.org/post/100-schnurrpfeifereien/"
+           LABEL="Hundert Schnurrpfeifereien"
+           TYPE="monograph">
+  <mets:metsHdr CREATEDATE="2026-12-03T01:58:54Z" RECORDSTATUS="complete">
+    <mets:agent ROLE="CREATOR" TYPE="ORGANIZATION">
+      <mets:name>Kinderbücher</mets:name>
+    </mets:agent>
+    <mets:altRecordID TYPE="IIIF manifest">https://xn--kinderbcher-zhb.projektemacher.org/post/100-schnurrpfeifereien/manifest.json</mets:altRecordID>
+  </mets:metsHdr>
+  <mets:dmdSec ID="dmd-1">
+    <mets:mdWrap MDTYPE="MODS" MDTYPEVERSION="3.7">
+      <mets:xmlData>
+        <mods:mods version="3.7">
+          <mods:titleInfo>
+            <mods:title>Hundert Schnurrpfeifereien</mods:title>
+          </mods:titleInfo>
+          <mods:typeOfResource>text</mods:typeOfResource>
+          <mods:originInfo>
+            <mods:dateIssued keyDate="yes" encoding="w3cdtf">1906</mods:dateIssued>
+          </mods:originInfo>
+          <mods:language>
+            <mods:languageTerm type="code" authority="iso639-2b">ger</mods:languageTerm>
+          </mods:language>
+          <mods:abstract>&#34;Hundert Schnurrpfeifereien&#34; von Sophus Tromholt, 13. Auflage, erschienen 1906 bei Reclam, Leipzig.</mods:abstract>
+          <mods:relatedItem type="host">
+            <mods:titleInfo>
+              <mods:title>Kinderbücher</mods:title>
+            </mods:titleInfo>
+            <mods:identifier type="uri">https://xn--kinderbcher-zhb.projektemacher.org/</mods:identifier>
+          </mods:relatedItem>
+          <mods:identifier type="uri">https://xn--kinderbcher-zhb.projektemacher.org/post/100-schnurrpfeifereien/</mods:identifier>
+          <mods:recordInfo>
+            <mods:recordContentSource>Kinderbücher</mods:recordContentSource>
+            <mods:recordIdentifier>https://xn--kinderbcher-zhb.projektemacher.org/post/100-schnurrpfeifereien/</mods:recordIdentifier>
+          </mods:recordInfo>
+        </mods:mods>
+      </mets:xmlData>
+    </mets:mdWrap>
+  </mets:dmdSec>
+  <mets:fileSec>
+    <mets:fileGrp USE="DEFAULT">
+      <mets:file ID="file-front" MIMETYPE="image/jpeg" SEQ="1">
+        <mets:FLocat LOCTYPE="URL" xlink:href="https://static.projektemacher.org/kinderbuecher/post/100-schnurrpfeifereien/front/full/full/0/default.jpg"/>
+      </mets:file>
+      <mets:file ID="file-front-verso" MIMETYPE="image/jpeg" SEQ="2">
+        <mets:FLocat LOCTYPE="URL" xlink:href="https://static.projektemacher.org/kinderbuecher/post/100-schnurrpfeifereien/front-verso/full/full/0/default.jpg"/>
+      </mets:file>
+      <mets:file ID="file-front-recto" MIMETYPE="image/jpeg" SEQ="3">
+        <mets:FLocat LOCTYPE="URL" xlink:href="https://static.projektemacher.org/kinderbuecher/post/100-schnurrpfeifereien/front-recto/full/full/0/default.jpg"/>
+      </mets:file>
+      <mets:file ID="file-page000" MIMETYPE="image/jpeg" SEQ="4">
+        <mets:FLocat LOCTYPE="URL" xlink:href="https://static.projektemacher.org/kinderbuecher/post/100-schnurrpfeifereien/page000/full/full/0/default.jpg"/>
+      </mets:file>
+      <mets:file ID="file-page001" MIMETYPE="image/jpeg" SEQ="5">
+        <mets:FLocat LOCTYPE="URL" xlink:href="https://static.projektemacher.org/kinderbuecher/post/100-schnurrpfeifereien/page001/full/full/0/default.jpg"/>
+      </mets:file>
+      <mets:file ID="file-page002" MIMETYPE="image/jpeg" SEQ="6">
+        <mets:FLocat LOCTYPE="URL" xlink:href="https://static.projektemacher.org/kinderbuecher/post/100-schnurrpfeifereien/page002/full/full/0/default.jpg"/>
+      </mets:file>
+      <mets:file ID="file-page003" MIMETYPE="image/jpeg" SEQ="7">
+        <mets:FLocat LOCTYPE="URL" xlink:href="https://static.projektemacher.org/kinderbuecher/post/100-schnurrpfeifereien/page003/full/full/0/default.jpg"/>
+      </mets:file>
+      <mets:file ID="file-page004" MIMETYPE="image/jpeg" SEQ="8">
+        <mets:FLocat LOCTYPE="URL" xlink:href="https://static.projektemacher.org/kinderbuecher/post/100-schnurrpfeifereien/page004/full/full/0/default.jpg"/>
+      </mets:file>
+      <mets:file ID="file-page005" MIMETYPE="image/jpeg" SEQ="9">
+        <mets:FLocat LOCTYPE="URL" xlink:href="https://static.projektemacher.org/kinderbuecher/post/100-schnurrpfeifereien/page005/full/full/0/default.jpg"/>
+      </mets:file>
+      <mets:file ID="file-page006" MIMETYPE="image/jpeg" SEQ="10">
+        <mets:FLocat LOCTYPE="URL" xlink:href="https://static.projektemacher.org/kinderbuecher/post/100-schnurrpfeifereien/page006/full/full/0/default.jpg"/>
+      </mets:file>
+      <mets:file ID="file-page007" MIMETYPE="image/jpeg" SEQ="11">
+        <mets:FLocat LOCTYPE="URL" xlink:href="https://static.projektemacher.org/kinderbuecher/post/100-schnurrpfeifereien/page007/full/full/0/default.jpg"/>
+      </mets:file>
+      <mets:file ID="file-page008" MIMETYPE="image/jpeg" SEQ="12">
+        <mets:FLocat LOCTYPE="URL" xlink:href="https://static.projektemacher.org/kinderbuecher/post/100-schnurrpfeifereien/page008/full/full/0/default.jpg"/>
+      </mets:file>
+      <mets:file ID="file-page009" MIMETYPE="image/jpeg" SEQ="13">
+        <mets:FLocat LOCTYPE="URL" xlink:href="https://static.projektemacher.org/kinderbuecher/post/100-schnurrpfeifereien/page009/full/full/0/default.jpg"/>
+      </mets:file>
+      <mets:file ID="file-page010" MIMETYPE="image/jpeg" SEQ="14">
+        <mets:FLocat LOCTYPE="URL" xlink:href="https://static.projektemacher.org/kinderbuecher/post/100-schnurrpfeifereien/page010/full/full/0/default.jpg"/>
+      </mets:file>
+      <mets:file ID="file-page011" MIMETYPE="image/jpeg" SEQ="15">
+        <mets:FLocat LOCTYPE="URL" xlink:href="https://static.projektemacher.org/kinderbuecher/post/100-schnurrpfeifereien/page011/full/full/0/default.jpg"/>
+      </mets:file>
+      <mets:file ID="file-page012" MIMETYPE="image/jpeg" SEQ="16">
+        <mets:FLocat LOCTYPE="URL" xlink:href="https://static.projektemacher.org/kinderbuecher/post/100-schnurrpfeifereien/page012/full/full/0/default.jpg"/>
+      </mets:file>
+      <mets:file ID="file-page013" MIMETYPE="image/jpeg" SEQ="17">
+        <mets:FLocat LOCTYPE="URL" xlink:href="https://static.projektemacher.org/kinderbuecher/post/100-schnurrpfeifereien/page013/full/full/0/default.jpg"/>
+      </mets:file>
+      <mets:file ID="file-page014" MIMETYPE="image/jpeg" SEQ="18">
+        <mets:FLocat LOCTYPE="URL" xlink:href="https://static.projektemacher.org/kinderbuecher/post/100-schnurrpfeifereien/page014/full/full/0/default.jpg"/>
+      </mets:file>
+      <mets:file ID="file-page015" MIMETYPE="image/jpeg" SEQ="19">
+        <mets:FLocat LOCTYPE="URL" xlink:href="https://static.projektemacher.org/kinderbuecher/post/100-schnurrpfeifereien/page015/full/full/0/default.jpg"/>
+      </mets:file>
+      <mets:file ID="file-page016" MIMETYPE="image/jpeg" SEQ="20">
+        <mets:FLocat LOCTYPE="URL" xlink:href="https://static.projektemacher.org/kinderbuecher/post/100-schnurrpfeifereien/page016/full/full/0/default.jpg"/>
+      </mets:file>
+      <mets:file ID="file-page017" MIMETYPE="image/jpeg" SEQ="21">
+        <mets:FLocat LOCTYPE="URL" xlink:href="https://static.projektemacher.org/kinderbuecher/post/100-schnurrpfeifereien/page017/full/full/0/default.jpg"/>
+      </mets:file>
+      <mets:file ID="file-page018" MIMETYPE="image/jpeg" SEQ="22">
+        <mets:FLocat LOCTYPE="URL" xlink:href="https://static.projektemacher.org/kinderbuecher/post/100-schnurrpfeifereien/page018/full/full/0/default.jpg"/>
+      </mets:file>
+      <mets:file ID="file-page019" MIMETYPE="image/jpeg" SEQ="23">
+        <mets:FLocat LOCTYPE="URL" xlink:href="https://static.projektemacher.org/kinderbuecher/post/100-schnurrpfeifereien/page019/full/full/0/default.jpg"/>
+      </mets:file>
+      <mets:file ID="file-page020" MIMETYPE="image/jpeg" SEQ="24">
+        <mets:FLocat LOCTYPE="URL" xlink:href="https://static.projektemacher.org/kinderbuecher/post/100-schnurrpfeifereien/page020/full/full/0/default.jpg"/>
+      </mets:file>
+      <mets:file ID="file-page021" MIMETYPE="image/jpeg" SEQ="25">
+        <mets:FLocat LOCTYPE="URL" xlink:href="https://static.projektemacher.org/kinderbuecher/post/100-schnurrpfeifereien/page021/full/full/0/default.jpg"/>
+      </mets:file>
+      <mets:file ID="file-page022" MIMETYPE="image/jpeg" SEQ="26">
+        <mets:FLocat LOCTYPE="URL" xlink:href="https://static.projektemacher.org/kinderbuecher/post/100-schnurrpfeifereien/page022/full/full/0/default.jpg"/>
+      </mets:file>
+      <mets:file ID="file-page023" MIMETYPE="image/jpeg" SEQ="27">
+        <mets:FLocat LOCTYPE="URL" xlink:href="https://static.projektemacher.org/kinderbuecher/post/100-schnurrpfeifereien/page023/full/full/0/default.jpg"/>
+      </mets:file>
+      <mets:file ID="file-page024" MIMETYPE="image/jpeg" SEQ="28">
+        <mets:FLocat LOCTYPE="URL" xlink:href="https://static.projektemacher.org/kinderbuecher/post/100-schnurrpfeifereien/page024/full/full/0/default.jpg"/>
+      </mets:file>
+      <mets:file ID="file-page025" MIMETYPE="image/jpeg" SEQ="29">
+        <mets:FLocat LOCTYPE="URL" xlink:href="https://static.projektemacher.org/kinderbuecher/post/100-schnurrpfeifereien/page025/full/full/0/default.jpg"/>
+      </mets:file>
+      <mets:file ID="file-page026" MIMETYPE="image/jpeg" SEQ="30">
+        <mets:FLocat LOCTYPE="URL" xlink:href="https://static.projektemacher.org/kinderbuecher/post/100-schnurrpfeifereien/page026/full/full/0/default.jpg"/>
+      </mets:file>
+      <mets:file ID="file-page027" MIMETYPE="image/jpeg" SEQ="31">
+        <mets:FLocat LOCTYPE="URL" xlink:href="https://static.projektemacher.org/kinderbuecher/post/100-schnurrpfeifereien/page027/full/full/0/default.jpg"/>
+      </mets:file>
+      <mets:file ID="file-page028" MIMETYPE="image/jpeg" SEQ="32">
+        <mets:FLocat LOCTYPE="URL" xlink:href="https://static.projektemacher.org/kinderbuecher/post/100-schnurrpfeifereien/page028/full/full/0/default.jpg"/>
+      </mets:file>
+      <mets:file ID="file-page029" MIMETYPE="image/jpeg" SEQ="33">
+        <mets:FLocat LOCTYPE="URL" xlink:href="https://static.projektemacher.org/kinderbuecher/post/100-schnurrpfeifereien/page029/full/full/0/default.jpg"/>
+      </mets:file>
+      <mets:file ID="file-page030" MIMETYPE="image/jpeg" SEQ="34">
+        <mets:FLocat LOCTYPE="URL" xlink:href="https://static.projektemacher.org/kinderbuecher/post/100-schnurrpfeifereien/page030/full/full/0/default.jpg"/>
+      </mets:file>
+      <mets:file ID="file-page031" MIMETYPE="image/jpeg" SEQ="35">
+        <mets:FLocat LOCTYPE="URL" xlink:href="https://static.projektemacher.org/kinderbuecher/post/100-schnurrpfeifereien/page031/full/full/0/default.jpg"/>
+      </mets:file>
+      <mets:file ID="file-page032" MIMETYPE="image/jpeg" SEQ="36">
+        <mets:FLocat LOCTYPE="URL" xlink:href="https://static.projektemacher.org/kinderbuecher/post/100-schnurrpfeifereien/page032/full/full/0/default.jpg"/>
+      </mets:file>
+      <mets:file ID="file-page033" MIMETYPE="image/jpeg" SEQ="37">
+        <mets:FLocat LOCTYPE="URL" xlink:href="https://static.projektemacher.org/kinderbuecher/post/100-schnurrpfeifereien/page033/full/full/0/default.jpg"/>
+      </mets:file>
+      <mets:file ID="file-page034" MIMETYPE="image/jpeg" SEQ="38">
+        <mets:FLocat LOCTYPE="URL" xlink:href="https://static.projektemacher.org/kinderbuecher/post/100-schnurrpfeifereien/page034/full/full/0/default.jpg"/>
+      </mets:file>
+      <mets:file ID="file-page035" MIMETYPE="image/jpeg" SEQ="39">
+        <mets:FLocat LOCTYPE="URL" xlink:href="https://static.projektemacher.org/kinderbuecher/post/100-schnurrpfeifereien/page035/full/full/0/default.jpg"/>
+      </mets:file>
+      <mets:file ID="file-page036" MIMETYPE="image/jpeg" SEQ="40">
+        <mets:FLocat LOCTYPE="URL" xlink:href="https://static.projektemacher.org/kinderbuecher/post/100-schnurrpfeifereien/page036/full/full/0/default.jpg"/>
+      </mets:file>
+      <mets:file ID="file-page037" MIMETYPE="image/jpeg" SEQ="41">
+        <mets:FLocat LOCTYPE="URL" xlink:href="https://static.projektemacher.org/kinderbuecher/post/100-schnurrpfeifereien/page037/full/full/0/default.jpg"/>
+      </mets:file>
+      <mets:file ID="file-page038" MIMETYPE="image/jpeg" SEQ="42">
+        <mets:FLocat LOCTYPE="URL" xlink:href="https://static.projektemacher.org/kinderbuecher/post/100-schnurrpfeifereien/page038/full/full/0/default.jpg"/>
+      </mets:file>
+      <mets:file ID="file-page039" MIMETYPE="image/jpeg" SEQ="43">
+        <mets:FLocat LOCTYPE="URL" xlink:href="https://static.projektemacher.org/kinderbuecher/post/100-schnurrpfeifereien/page039/full/full/0/default.jpg"/>
+      </mets:file>
+      <mets:file ID="file-page040" MIMETYPE="image/jpeg" SEQ="44">
+        <mets:FLocat LOCTYPE="URL" xlink:href="https://static.projektemacher.org/kinderbuecher/post/100-schnurrpfeifereien/page040/full/full/0/default.jpg"/>
+      </mets:file>
+      <mets:file ID="file-page041" MIMETYPE="image/jpeg" SEQ="45">
+        <mets:FLocat LOCTYPE="URL" xlink:href="https://static.projektemacher.org/kinderbuecher/post/100-schnurrpfeifereien/page041/full/full/0/default.jpg"/>
+      </mets:file>
+      <mets:file ID="file-page042" MIMETYPE="image/jpeg" SEQ="46">
+        <mets:FLocat LOCTYPE="URL" xlink:href="https://static.projektemacher.org/kinderbuecher/post/100-schnurrpfeifereien/page042/full/full/0/default.jpg"/>
+      </mets:file>
+      <mets:file ID="file-page043" MIMETYPE="image/jpeg" SEQ="47">
+        <mets:FLocat LOCTYPE="URL" xlink:href="https://static.projektemacher.org/kinderbuecher/post/100-schnurrpfeifereien/page043/full/full/0/default.jpg"/>
+      </mets:file>
+      <mets:file ID="file-page044" MIMETYPE="image/jpeg" SEQ="48">
+        <mets:FLocat LOCTYPE="URL" xlink:href="https://static.projektemacher.org/kinderbuecher/post/100-schnurrpfeifereien/page044/full/full/0/default.jpg"/>
+      </mets:file>
+      <mets:file ID="file-page045" MIMETYPE="image/jpeg" SEQ="49">
+        <mets:FLocat LOCTYPE="URL" xlink:href="https://static.projektemacher.org/kinderbuecher/post/100-schnurrpfeifereien/page045/full/full/0/default.jpg"/>
+      </mets:file>
+      <mets:file ID="file-page046" MIMETYPE="image/jpeg" SEQ="50">
+        <mets:FLocat LOCTYPE="URL" xlink:href="https://static.projektemacher.org/kinderbuecher/post/100-schnurrpfeifereien/page046/full/full/0/default.jpg"/>
+      </mets:file>
+      <mets:file ID="file-page047" MIMETYPE="image/jpeg" SEQ="51">
+        <mets:FLocat LOCTYPE="URL" xlink:href="https://static.projektemacher.org/kinderbuecher/post/100-schnurrpfeifereien/page047/full/full/0/default.jpg"/>
+      </mets:file>
+      <mets:file ID="file-page048" MIMETYPE="image/jpeg" SEQ="52">
+        <mets:FLocat LOCTYPE="URL" xlink:href="https://static.projektemacher.org/kinderbuecher/post/100-schnurrpfeifereien/page048/full/full/0/default.jpg"/>
+      </mets:file>
+      <mets:file ID="file-page049" MIMETYPE="image/jpeg" SEQ="53">
+        <mets:FLocat LOCTYPE="URL" xlink:href="https://static.projektemacher.org/kinderbuecher/post/100-schnurrpfeifereien/page049/full/full/0/default.jpg"/>
+      </mets:file>
+      <mets:file ID="file-page050" MIMETYPE="image/jpeg" SEQ="54">
+        <mets:FLocat LOCTYPE="URL" xlink:href="https://static.projektemacher.org/kinderbuecher/post/100-schnurrpfeifereien/page050/full/full/0/default.jpg"/>
+      </mets:file>
+      <mets:file ID="file-page051" MIMETYPE="image/jpeg" SEQ="55">
+        <mets:FLocat LOCTYPE="URL" xlink:href="https://static.projektemacher.org/kinderbuecher/post/100-schnurrpfeifereien/page051/full/full/0/default.jpg"/>
+      </mets:file>
+      <mets:file ID="file-page052" MIMETYPE="image/jpeg" SEQ="56">
+        <mets:FLocat LOCTYPE="URL" xlink:href="https://static.projektemacher.org/kinderbuecher/post/100-schnurrpfeifereien/page052/full/full/0/default.jpg"/>
+      </mets:file>
+      <mets:file ID="file-page053" MIMETYPE="image/jpeg" SEQ="57">
+        <mets:FLocat LOCTYPE="URL" xlink:href="https://static.projektemacher.org/kinderbuecher/post/100-schnurrpfeifereien/page053/full/full/0/default.jpg"/>
+      </mets:file>
+      <mets:file ID="file-page054" MIMETYPE="image/jpeg" SEQ="58">
+        <mets:FLocat LOCTYPE="URL" xlink:href="https://static.projektemacher.org/kinderbuecher/post/100-schnurrpfeifereien/page054/full/full/0/default.jpg"/>
+      </mets:file>
+      <mets:file ID="file-page055" MIMETYPE="image/jpeg" SEQ="59">
+        <mets:FLocat LOCTYPE="URL" xlink:href="https://static.projektemacher.org/kinderbuecher/post/100-schnurrpfeifereien/page055/full/full/0/default.jpg"/>
+      </mets:file>
+      <mets:file ID="file-page056" MIMETYPE="image/jpeg" SEQ="60">
+        <mets:FLocat LOCTYPE="URL" xlink:href="https://static.projektemacher.org/kinderbuecher/post/100-schnurrpfeifereien/page056/full/full/0/default.jpg"/>
+      </mets:file>
+      <mets:file ID="file-page057" MIMETYPE="image/jpeg" SEQ="61">
+        <mets:FLocat LOCTYPE="URL" xlink:href="https://static.projektemacher.org/kinderbuecher/post/100-schnurrpfeifereien/page057/full/full/0/default.jpg"/>
+      </mets:file>
+      <mets:file ID="file-page058" MIMETYPE="image/jpeg" SEQ="62">
+        <mets:FLocat LOCTYPE="URL" xlink:href="https://static.projektemacher.org/kinderbuecher/post/100-schnurrpfeifereien/page058/full/full/0/default.jpg"/>
+      </mets:file>
+      <mets:file ID="file-page059" MIMETYPE="image/jpeg" SEQ="63">
+        <mets:FLocat LOCTYPE="URL" xlink:href="https://static.projektemacher.org/kinderbuecher/post/100-schnurrpfeifereien/page059/full/full/0/default.jpg"/>
+      </mets:file>
+      <mets:file ID="file-page060" MIMETYPE="image/jpeg" SEQ="64">
+        <mets:FLocat LOCTYPE="URL" xlink:href="https://static.projektemacher.org/kinderbuecher/post/100-schnurrpfeifereien/page060/full/full/0/default.jpg"/>
+      </mets:file>
+      <mets:file ID="file-page061" MIMETYPE="image/jpeg" SEQ="65">
+        <mets:FLocat LOCTYPE="URL" xlink:href="https://static.projektemacher.org/kinderbuecher/post/100-schnurrpfeifereien/page061/full/full/0/default.jpg"/>
+      </mets:file>
+      <mets:file ID="file-page062" MIMETYPE="image/jpeg" SEQ="66">
+        <mets:FLocat LOCTYPE="URL" xlink:href="https://static.projektemacher.org/kinderbuecher/post/100-schnurrpfeifereien/page062/full/full/0/default.jpg"/>
+      </mets:file>
+      <mets:file ID="file-page063" MIMETYPE="image/jpeg" SEQ="67">
+        <mets:FLocat LOCTYPE="URL" xlink:href="https://static.projektemacher.org/kinderbuecher/post/100-schnurrpfeifereien/page063/full/full/0/default.jpg"/>
+      </mets:file>
+      <mets:file ID="file-page064" MIMETYPE="image/jpeg" SEQ="68">
+        <mets:FLocat LOCTYPE="URL" xlink:href="https://static.projektemacher.org/kinderbuecher/post/100-schnurrpfeifereien/page064/full/full/0/default.jpg"/>
+      </mets:file>
+      <mets:file ID="file-page065" MIMETYPE="image/jpeg" SEQ="69">
+        <mets:FLocat LOCTYPE="URL" xlink:href="https://static.projektemacher.org/kinderbuecher/post/100-schnurrpfeifereien/page065/full/full/0/default.jpg"/>
+      </mets:file>
+      <mets:file ID="file-page066" MIMETYPE="image/jpeg" SEQ="70">
+        <mets:FLocat LOCTYPE="URL" xlink:href="https://static.projektemacher.org/kinderbuecher/post/100-schnurrpfeifereien/page066/full/full/0/default.jpg"/>
+      </mets:file>
+      <mets:file ID="file-page067" MIMETYPE="image/jpeg" SEQ="71">
+        <mets:FLocat LOCTYPE="URL" xlink:href="https://static.projektemacher.org/kinderbuecher/post/100-schnurrpfeifereien/page067/full/full/0/default.jpg"/>
+      </mets:file>
+      <mets:file ID="file-page068" MIMETYPE="image/jpeg" SEQ="72">
+        <mets:FLocat LOCTYPE="URL" xlink:href="https://static.projektemacher.org/kinderbuecher/post/100-schnurrpfeifereien/page068/full/full/0/default.jpg"/>
+      </mets:file>
+      <mets:file ID="file-page069" MIMETYPE="image/jpeg" SEQ="73">
+        <mets:FLocat LOCTYPE="URL" xlink:href="https://static.projektemacher.org/kinderbuecher/post/100-schnurrpfeifereien/page069/full/full/0/default.jpg"/>
+      </mets:file>
+      <mets:file ID="file-page070" MIMETYPE="image/jpeg" SEQ="74">
+        <mets:FLocat LOCTYPE="URL" xlink:href="https://static.projektemacher.org/kinderbuecher/post/100-schnurrpfeifereien/page070/full/full/0/default.jpg"/>
+      </mets:file>
+      <mets:file ID="file-page071" MIMETYPE="image/jpeg" SEQ="75">
+        <mets:FLocat LOCTYPE="URL" xlink:href="https://static.projektemacher.org/kinderbuecher/post/100-schnurrpfeifereien/page071/full/full/0/default.jpg"/>
+      </mets:file>
+      <mets:file ID="file-page072" MIMETYPE="image/jpeg" SEQ="76">
+        <mets:FLocat LOCTYPE="URL" xlink:href="https://static.projektemacher.org/kinderbuecher/post/100-schnurrpfeifereien/page072/full/full/0/default.jpg"/>
+      </mets:file>
+      <mets:file ID="file-page073" MIMETYPE="image/jpeg" SEQ="77">
+        <mets:FLocat LOCTYPE="URL" xlink:href="https://static.projektemacher.org/kinderbuecher/post/100-schnurrpfeifereien/page073/full/full/0/default.jpg"/>
+      </mets:file>
+      <mets:file ID="file-page074" MIMETYPE="image/jpeg" SEQ="78">
+        <mets:FLocat LOCTYPE="URL" xlink:href="https://static.projektemacher.org/kinderbuecher/post/100-schnurrpfeifereien/page074/full/full/0/default.jpg"/>
+      </mets:file>
+      <mets:file ID="file-page075" MIMETYPE="image/jpeg" SEQ="79">
+        <mets:FLocat LOCTYPE="URL" xlink:href="https://static.projektemacher.org/kinderbuecher/post/100-schnurrpfeifereien/page075/full/full/0/default.jpg"/>
+      </mets:file>
+      <mets:file ID="file-page076" MIMETYPE="image/jpeg" SEQ="80">
+        <mets:FLocat LOCTYPE="URL" xlink:href="https://static.projektemacher.org/kinderbuecher/post/100-schnurrpfeifereien/page076/full/full/0/default.jpg"/>
+      </mets:file>
+      <mets:file ID="file-page077" MIMETYPE="image/jpeg" SEQ="81">
+        <mets:FLocat LOCTYPE="URL" xlink:href="https://static.projektemacher.org/kinderbuecher/post/100-schnurrpfeifereien/page077/full/full/0/default.jpg"/>
+      </mets:file>
+      <mets:file ID="file-page078" MIMETYPE="image/jpeg" SEQ="82">
+        <mets:FLocat LOCTYPE="URL" xlink:href="https://static.projektemacher.org/kinderbuecher/post/100-schnurrpfeifereien/page078/full/full/0/default.jpg"/>
+      </mets:file>
+      <mets:file ID="file-page079" MIMETYPE="image/jpeg" SEQ="83">
+        <mets:FLocat LOCTYPE="URL" xlink:href="https://static.projektemacher.org/kinderbuecher/post/100-schnurrpfeifereien/page079/full/full/0/default.jpg"/>
+      </mets:file>
+      <mets:file ID="file-page080" MIMETYPE="image/jpeg" SEQ="84">
+        <mets:FLocat LOCTYPE="URL" xlink:href="https://static.projektemacher.org/kinderbuecher/post/100-schnurrpfeifereien/page080/full/full/0/default.jpg"/>
+      </mets:file>
+      <mets:file ID="file-page081" MIMETYPE="image/jpeg" SEQ="85">
+        <mets:FLocat LOCTYPE="URL" xlink:href="https://static.projektemacher.org/kinderbuecher/post/100-schnurrpfeifereien/page081/full/full/0/default.jpg"/>
+      </mets:file>
+      <mets:file ID="file-page082" MIMETYPE="image/jpeg" SEQ="86">
+        <mets:FLocat LOCTYPE="URL" xlink:href="https://static.projektemacher.org/kinderbuecher/post/100-schnurrpfeifereien/page082/full/full/0/default.jpg"/>
+      </mets:file>
+      <mets:file ID="file-page083" MIMETYPE="image/jpeg" SEQ="87">
+        <mets:FLocat LOCTYPE="URL" xlink:href="https://static.projektemacher.org/kinderbuecher/post/100-schnurrpfeifereien/page083/full/full/0/default.jpg"/>
+      </mets:file>
+      <mets:file ID="file-page084" MIMETYPE="image/jpeg" SEQ="88">
+        <mets:FLocat LOCTYPE="URL" xlink:href="https://static.projektemacher.org/kinderbuecher/post/100-schnurrpfeifereien/page084/full/full/0/default.jpg"/>
+      </mets:file>
+      <mets:file ID="file-page085" MIMETYPE="image/jpeg" SEQ="89">
+        <mets:FLocat LOCTYPE="URL" xlink:href="https://static.projektemacher.org/kinderbuecher/post/100-schnurrpfeifereien/page085/full/full/0/default.jpg"/>
+      </mets:file>
+      <mets:file ID="file-page086" MIMETYPE="image/jpeg" SEQ="90">
+        <mets:FLocat LOCTYPE="URL" xlink:href="https://static.projektemacher.org/kinderbuecher/post/100-schnurrpfeifereien/page086/full/full/0/default.jpg"/>
+      </mets:file>
+      <mets:file ID="file-page087" MIMETYPE="image/jpeg" SEQ="91">
+        <mets:FLocat LOCTYPE="URL" xlink:href="https://static.projektemacher.org/kinderbuecher/post/100-schnurrpfeifereien/page087/full/full/0/default.jpg"/>
+      </mets:file>
+      <mets:file ID="file-page088" MIMETYPE="image/jpeg" SEQ="92">
+        <mets:FLocat LOCTYPE="URL" xlink:href="https://static.projektemacher.org/kinderbuecher/post/100-schnurrpfeifereien/page088/full/full/0/default.jpg"/>
+      </mets:file>
+      <mets:file ID="file-page089" MIMETYPE="image/jpeg" SEQ="93">
+        <mets:FLocat LOCTYPE="URL" xlink:href="https://static.projektemacher.org/kinderbuecher/post/100-schnurrpfeifereien/page089/full/full/0/default.jpg"/>
+      </mets:file>
+      <mets:file ID="file-page090" MIMETYPE="image/jpeg" SEQ="94">
+        <mets:FLocat LOCTYPE="URL" xlink:href="https://static.projektemacher.org/kinderbuecher/post/100-schnurrpfeifereien/page090/full/full/0/default.jpg"/>
+      </mets:file>
+      <mets:file ID="file-page091" MIMETYPE="image/jpeg" SEQ="95">
+        <mets:FLocat LOCTYPE="URL" xlink:href="https://static.projektemacher.org/kinderbuecher/post/100-schnurrpfeifereien/page091/full/full/0/default.jpg"/>
+      </mets:file>
+      <mets:file ID="file-page092" MIMETYPE="image/jpeg" SEQ="96">
+        <mets:FLocat LOCTYPE="URL" xlink:href="https://static.projektemacher.org/kinderbuecher/post/100-schnurrpfeifereien/page092/full/full/0/default.jpg"/>
+      </mets:file>
+      <mets:file ID="file-page093" MIMETYPE="image/jpeg" SEQ="97">
+        <mets:FLocat LOCTYPE="URL" xlink:href="https://static.projektemacher.org/kinderbuecher/post/100-schnurrpfeifereien/page093/full/full/0/default.jpg"/>
+      </mets:file>
+      <mets:file ID="file-page094" MIMETYPE="image/jpeg" SEQ="98">
+        <mets:FLocat LOCTYPE="URL" xlink:href="https://static.projektemacher.org/kinderbuecher/post/100-schnurrpfeifereien/page094/full/full/0/default.jpg"/>
+      </mets:file>
+      <mets:file ID="file-page095" MIMETYPE="image/jpeg" SEQ="99">
+        <mets:FLocat LOCTYPE="URL" xlink:href="https://static.projektemacher.org/kinderbuecher/post/100-schnurrpfeifereien/page095/full/full/0/default.jpg"/>
+      </mets:file>
+      <mets:file ID="file-page096" MIMETYPE="image/jpeg" SEQ="100">
+        <mets:FLocat LOCTYPE="URL" xlink:href="https://static.projektemacher.org/kinderbuecher/post/100-schnurrpfeifereien/page096/full/full/0/default.jpg"/>
+      </mets:file>
+      <mets:file ID="file-page097" MIMETYPE="image/jpeg" SEQ="101">
+        <mets:FLocat LOCTYPE="URL" xlink:href="https://static.projektemacher.org/kinderbuecher/post/100-schnurrpfeifereien/page097/full/full/0/default.jpg"/>
+      </mets:file>
+      <mets:file ID="file-page098" MIMETYPE="image/jpeg" SEQ="102">
+        <mets:FLocat LOCTYPE="URL" xlink:href="https://static.projektemacher.org/kinderbuecher/post/100-schnurrpfeifereien/page098/full/full/0/default.jpg"/>
+      </mets:file>
+      <mets:file ID="file-page099" MIMETYPE="image/jpeg" SEQ="103">
+        <mets:FLocat LOCTYPE="URL" xlink:href="https://static.projektemacher.org/kinderbuecher/post/100-schnurrpfeifereien/page099/full/full/0/default.jpg"/>
+      </mets:file>
+      <mets:file ID="file-page100" MIMETYPE="image/jpeg" SEQ="104">
+        <mets:FLocat LOCTYPE="URL" xlink:href="https://static.projektemacher.org/kinderbuecher/post/100-schnurrpfeifereien/page100/full/full/0/default.jpg"/>
+      </mets:file>
+      <mets:file ID="file-page101" MIMETYPE="image/jpeg" SEQ="105">
+        <mets:FLocat LOCTYPE="URL" xlink:href="https://static.projektemacher.org/kinderbuecher/post/100-schnurrpfeifereien/page101/full/full/0/default.jpg"/>
+      </mets:file>
+      <mets:file ID="file-page102" MIMETYPE="image/jpeg" SEQ="106">
+        <mets:FLocat LOCTYPE="URL" xlink:href="https://static.projektemacher.org/kinderbuecher/post/100-schnurrpfeifereien/page102/full/full/0/default.jpg"/>
+      </mets:file>
+      <mets:file ID="file-page103" MIMETYPE="image/jpeg" SEQ="107">
+        <mets:FLocat LOCTYPE="URL" xlink:href="https://static.projektemacher.org/kinderbuecher/post/100-schnurrpfeifereien/page103/full/full/0/default.jpg"/>
+      </mets:file>
+      <mets:file ID="file-page104" MIMETYPE="image/jpeg" SEQ="108">
+        <mets:FLocat LOCTYPE="URL" xlink:href="https://static.projektemacher.org/kinderbuecher/post/100-schnurrpfeifereien/page104/full/full/0/default.jpg"/>
+      </mets:file>
+      <mets:file ID="file-page105" MIMETYPE="image/jpeg" SEQ="109">
+        <mets:FLocat LOCTYPE="URL" xlink:href="https://static.projektemacher.org/kinderbuecher/post/100-schnurrpfeifereien/page105/full/full/0/default.jpg"/>
+      </mets:file>
+      <mets:file ID="file-page106" MIMETYPE="image/jpeg" SEQ="110">
+        <mets:FLocat LOCTYPE="URL" xlink:href="https://static.projektemacher.org/kinderbuecher/post/100-schnurrpfeifereien/page106/full/full/0/default.jpg"/>
+      </mets:file>
+      <mets:file ID="file-page107" MIMETYPE="image/jpeg" SEQ="111">
+        <mets:FLocat LOCTYPE="URL" xlink:href="https://static.projektemacher.org/kinderbuecher/post/100-schnurrpfeifereien/page107/full/full/0/default.jpg"/>
+      </mets:file>
+      <mets:file ID="file-page108" MIMETYPE="image/jpeg" SEQ="112">
+        <mets:FLocat LOCTYPE="URL" xlink:href="https://static.projektemacher.org/kinderbuecher/post/100-schnurrpfeifereien/page108/full/full/0/default.jpg"/>
+      </mets:file>
+      <mets:file ID="file-page109" MIMETYPE="image/jpeg" SEQ="113">
+        <mets:FLocat LOCTYPE="URL" xlink:href="https://static.projektemacher.org/kinderbuecher/post/100-schnurrpfeifereien/page109/full/full/0/default.jpg"/>
+      </mets:file>
+      <mets:file ID="file-page110" MIMETYPE="image/jpeg" SEQ="114">
+        <mets:FLocat LOCTYPE="URL" xlink:href="https://static.projektemacher.org/kinderbuecher/post/100-schnurrpfeifereien/page110/full/full/0/default.jpg"/>
+      </mets:file>
+      <mets:file ID="file-page111" MIMETYPE="image/jpeg" SEQ="115">
+        <mets:FLocat LOCTYPE="URL" xlink:href="https://static.projektemacher.org/kinderbuecher/post/100-schnurrpfeifereien/page111/full/full/0/default.jpg"/>
+      </mets:file>
+      <mets:file ID="file-page112" MIMETYPE="image/jpeg" SEQ="116">
+        <mets:FLocat LOCTYPE="URL" xlink:href="https://static.projektemacher.org/kinderbuecher/post/100-schnurrpfeifereien/page112/full/full/0/default.jpg"/>
+      </mets:file>
+      <mets:file ID="file-page113" MIMETYPE="image/jpeg" SEQ="117">
+        <mets:FLocat LOCTYPE="URL" xlink:href="https://static.projektemacher.org/kinderbuecher/post/100-schnurrpfeifereien/page113/full/full/0/default.jpg"/>
+      </mets:file>
+      <mets:file ID="file-end-verso" MIMETYPE="image/jpeg" SEQ="118">
+        <mets:FLocat LOCTYPE="URL" xlink:href="https://static.projektemacher.org/kinderbuecher/post/100-schnurrpfeifereien/end-verso/full/full/0/default.jpg"/>
+      </mets:file>
+      <mets:file ID="file-end-recto" MIMETYPE="image/jpeg" SEQ="119">
+        <mets:FLocat LOCTYPE="URL" xlink:href="https://static.projektemacher.org/kinderbuecher/post/100-schnurrpfeifereien/end-recto/full/full/0/default.jpg"/>
+      </mets:file>
+      <mets:file ID="file-end" MIMETYPE="image/jpeg" SEQ="120">
+        <mets:FLocat LOCTYPE="URL" xlink:href="https://static.projektemacher.org/kinderbuecher/post/100-schnurrpfeifereien/end/full/full/0/default.jpg"/>
+      </mets:file>
+    </mets:fileGrp>
+  </mets:fileSec>
+  <mets:structMap TYPE="physical">
+    <mets:div TYPE="monograph" LABEL="Hundert Schnurrpfeifereien" DMDID="dmd-1">
+      <mets:div TYPE="page" ID="phys-front" LABEL="Vorderansicht" ORDER="1">
+        <mets:fptr FILEID="file-front"/>
+      </mets:div>
+      <mets:div TYPE="page" ID="phys-front-verso" LABEL="Vorderes Vorsatzpapier Verso" ORDER="2">
+        <mets:fptr FILEID="file-front-verso"/>
+      </mets:div>
+      <mets:div TYPE="page" ID="phys-front-recto" LABEL="Vorderes Vorsatzpapier Recto" ORDER="3">
+        <mets:fptr FILEID="file-front-recto"/>
+      </mets:div>
+      <mets:div TYPE="page" ID="phys-page000" LABEL="0" ORDER="4">
+        <mets:fptr FILEID="file-page000"/>
+      </mets:div>
+      <mets:div TYPE="page" ID="phys-page001" LABEL="1" ORDER="5">
+        <mets:fptr FILEID="file-page001"/>
+      </mets:div>
+      <mets:div TYPE="page" ID="phys-page002" LABEL="2" ORDER="6">
+        <mets:fptr FILEID="file-page002"/>
+      </mets:div>
+      <mets:div TYPE="page" ID="phys-page003" LABEL="3" ORDER="7">
+        <mets:fptr FILEID="file-page003"/>
+      </mets:div>
+      <mets:div TYPE="page" ID="phys-page004" LABEL="4" ORDER="8">
+        <mets:fptr FILEID="file-page004"/>
+      </mets:div>
+      <mets:div TYPE="page" ID="phys-page005" LABEL="5" ORDER="9">
+        <mets:fptr FILEID="file-page005"/>
+      </mets:div>
+      <mets:div TYPE="page" ID="phys-page006" LABEL="6" ORDER="10">
+        <mets:fptr FILEID="file-page006"/>
+      </mets:div>
+      <mets:div TYPE="page" ID="phys-page007" LABEL="7" ORDER="11">
+        <mets:fptr FILEID="file-page007"/>
+      </mets:div>
+      <mets:div TYPE="page" ID="phys-page008" LABEL="8" ORDER="12">
+        <mets:fptr FILEID="file-page008"/>
+      </mets:div>
+      <mets:div TYPE="page" ID="phys-page009" LABEL="9" ORDER="13">
+        <mets:fptr FILEID="file-page009"/>
+      </mets:div>
+      <mets:div TYPE="page" ID="phys-page010" LABEL="10" ORDER="14">
+        <mets:fptr FILEID="file-page010"/>
+      </mets:div>
+      <mets:div TYPE="page" ID="phys-page011" LABEL="11" ORDER="15">
+        <mets:fptr FILEID="file-page011"/>
+      </mets:div>
+      <mets:div TYPE="page" ID="phys-page012" LABEL="12" ORDER="16">
+        <mets:fptr FILEID="file-page012"/>
+      </mets:div>
+      <mets:div TYPE="page" ID="phys-page013" LABEL="13" ORDER="17">
+        <mets:fptr FILEID="file-page013"/>
+      </mets:div>
+      <mets:div TYPE="page" ID="phys-page014" LABEL="14" ORDER="18">
+        <mets:fptr FILEID="file-page014"/>
+      </mets:div>
+      <mets:div TYPE="page" ID="phys-page015" LABEL="15" ORDER="19">
+        <mets:fptr FILEID="file-page015"/>
+      </mets:div>
+      <mets:div TYPE="page" ID="phys-page016" LABEL="16" ORDER="20">
+        <mets:fptr FILEID="file-page016"/>
+      </mets:div>
+      <mets:div TYPE="page" ID="phys-page017" LABEL="17" ORDER="21">
+        <mets:fptr FILEID="file-page017"/>
+      </mets:div>
+      <mets:div TYPE="page" ID="phys-page018" LABEL="18" ORDER="22">
+        <mets:fptr FILEID="file-page018"/>
+      </mets:div>
+      <mets:div TYPE="page" ID="phys-page019" LABEL="19" ORDER="23">
+        <mets:fptr FILEID="file-page019"/>
+      </mets:div>
+      <mets:div TYPE="page" ID="phys-page020" LABEL="20" ORDER="24">
+        <mets:fptr FILEID="file-page020"/>
+      </mets:div>
+      <mets:div TYPE="page" ID="phys-page021" LABEL="21" ORDER="25">
+        <mets:fptr FILEID="file-page021"/>
+      </mets:div>
+      <mets:div TYPE="page" ID="phys-page022" LABEL="22" ORDER="26">
+        <mets:fptr FILEID="file-page022"/>
+      </mets:div>
+      <mets:div TYPE="page" ID="phys-page023" LABEL="23" ORDER="27">
+        <mets:fptr FILEID="file-page023"/>
+      </mets:div>
+      <mets:div TYPE="page" ID="phys-page024" LABEL="24" ORDER="28">
+        <mets:fptr FILEID="file-page024"/>
+      </mets:div>
+      <mets:div TYPE="page" ID="phys-page025" LABEL="25" ORDER="29">
+        <mets:fptr FILEID="file-page025"/>
+      </mets:div>
+      <mets:div TYPE="page" ID="phys-page026" LABEL="26" ORDER="30">
+        <mets:fptr FILEID="file-page026"/>
+      </mets:div>
+      <mets:div TYPE="page" ID="phys-page027" LABEL="27" ORDER="31">
+        <mets:fptr FILEID="file-page027"/>
+      </mets:div>
+      <mets:div TYPE="page" ID="phys-page028" LABEL="28" ORDER="32">
+        <mets:fptr FILEID="file-page028"/>
+      </mets:div>
+      <mets:div TYPE="page" ID="phys-page029" LABEL="29" ORDER="33">
+        <mets:fptr FILEID="file-page029"/>
+      </mets:div>
+      <mets:div TYPE="page" ID="phys-page030" LABEL="30" ORDER="34">
+        <mets:fptr FILEID="file-page030"/>
+      </mets:div>
+      <mets:div TYPE="page" ID="phys-page031" LABEL="31" ORDER="35">
+        <mets:fptr FILEID="file-page031"/>
+      </mets:div>
+      <mets:div TYPE="page" ID="phys-page032" LABEL="32" ORDER="36">
+        <mets:fptr FILEID="file-page032"/>
+      </mets:div>
+      <mets:div TYPE="page" ID="phys-page033" LABEL="33" ORDER="37">
+        <mets:fptr FILEID="file-page033"/>
+      </mets:div>
+      <mets:div TYPE="page" ID="phys-page034" LABEL="34" ORDER="38">
+        <mets:fptr FILEID="file-page034"/>
+      </mets:div>
+      <mets:div TYPE="page" ID="phys-page035" LABEL="35" ORDER="39">
+        <mets:fptr FILEID="file-page035"/>
+      </mets:div>
+      <mets:div TYPE="page" ID="phys-page036" LABEL="36" ORDER="40">
+        <mets:fptr FILEID="file-page036"/>
+      </mets:div>
+      <mets:div TYPE="page" ID="phys-page037" LABEL="37" ORDER="41">
+        <mets:fptr FILEID="file-page037"/>
+      </mets:div>
+      <mets:div TYPE="page" ID="phys-page038" LABEL="38" ORDER="42">
+        <mets:fptr FILEID="file-page038"/>
+      </mets:div>
+      <mets:div TYPE="page" ID="phys-page039" LABEL="39" ORDER="43">
+        <mets:fptr FILEID="file-page039"/>
+      </mets:div>
+      <mets:div TYPE="page" ID="phys-page040" LABEL="40" ORDER="44">
+        <mets:fptr FILEID="file-page040"/>
+      </mets:div>
+      <mets:div TYPE="page" ID="phys-page041" LABEL="41" ORDER="45">
+        <mets:fptr FILEID="file-page041"/>
+      </mets:div>
+      <mets:div TYPE="page" ID="phys-page042" LABEL="42" ORDER="46">
+        <mets:fptr FILEID="file-page042"/>
+      </mets:div>
+      <mets:div TYPE="page" ID="phys-page043" LABEL="43" ORDER="47">
+        <mets:fptr FILEID="file-page043"/>
+      </mets:div>
+      <mets:div TYPE="page" ID="phys-page044" LABEL="44" ORDER="48">
+        <mets:fptr FILEID="file-page044"/>
+      </mets:div>
+      <mets:div TYPE="page" ID="phys-page045" LABEL="45" ORDER="49">
+        <mets:fptr FILEID="file-page045"/>
+      </mets:div>
+      <mets:div TYPE="page" ID="phys-page046" LABEL="46" ORDER="50">
+        <mets:fptr FILEID="file-page046"/>
+      </mets:div>
+      <mets:div TYPE="page" ID="phys-page047" LABEL="47" ORDER="51">
+        <mets:fptr FILEID="file-page047"/>
+      </mets:div>
+      <mets:div TYPE="page" ID="phys-page048" LABEL="48" ORDER="52">
+        <mets:fptr FILEID="file-page048"/>
+      </mets:div>
+      <mets:div TYPE="page" ID="phys-page049" LABEL="49" ORDER="53">
+        <mets:fptr FILEID="file-page049"/>
+      </mets:div>
+      <mets:div TYPE="page" ID="phys-page050" LABEL="50" ORDER="54">
+        <mets:fptr FILEID="file-page050"/>
+      </mets:div>
+      <mets:div TYPE="page" ID="phys-page051" LABEL="51" ORDER="55">
+        <mets:fptr FILEID="file-page051"/>
+      </mets:div>
+      <mets:div TYPE="page" ID="phys-page052" LABEL="52" ORDER="56">
+        <mets:fptr FILEID="file-page052"/>
+      </mets:div>
+      <mets:div TYPE="page" ID="phys-page053" LABEL="53" ORDER="57">
+        <mets:fptr FILEID="file-page053"/>
+      </mets:div>
+      <mets:div TYPE="page" ID="phys-page054" LABEL="54" ORDER="58">
+        <mets:fptr FILEID="file-page054"/>
+      </mets:div>
+      <mets:div TYPE="page" ID="phys-page055" LABEL="55" ORDER="59">
+        <mets:fptr FILEID="file-page055"/>
+      </mets:div>
+      <mets:div TYPE="page" ID="phys-page056" LABEL="56" ORDER="60">
+        <mets:fptr FILEID="file-page056"/>
+      </mets:div>
+      <mets:div TYPE="page" ID="phys-page057" LABEL="57" ORDER="61">
+        <mets:fptr FILEID="file-page057"/>
+      </mets:div>
+      <mets:div TYPE="page" ID="phys-page058" LABEL="58" ORDER="62">
+        <mets:fptr FILEID="file-page058"/>
+      </mets:div>
+      <mets:div TYPE="page" ID="phys-page059" LABEL="59" ORDER="63">
+        <mets:fptr FILEID="file-page059"/>
+      </mets:div>
+      <mets:div TYPE="page" ID="phys-page060" LABEL="60" ORDER="64">
+        <mets:fptr FILEID="file-page060"/>
+      </mets:div>
+      <mets:div TYPE="page" ID="phys-page061" LABEL="61" ORDER="65">
+        <mets:fptr FILEID="file-page061"/>
+      </mets:div>
+      <mets:div TYPE="page" ID="phys-page062" LABEL="62" ORDER="66">
+        <mets:fptr FILEID="file-page062"/>
+      </mets:div>
+      <mets:div TYPE="page" ID="phys-page063" LABEL="63" ORDER="67">
+        <mets:fptr FILEID="file-page063"/>
+      </mets:div>
+      <mets:div TYPE="page" ID="phys-page064" LABEL="64" ORDER="68">
+        <mets:fptr FILEID="file-page064"/>
+      </mets:div>
+      <mets:div TYPE="page" ID="phys-page065" LABEL="65" ORDER="69">
+        <mets:fptr FILEID="file-page065"/>
+      </mets:div>
+      <mets:div TYPE="page" ID="phys-page066" LABEL="66" ORDER="70">
+        <mets:fptr FILEID="file-page066"/>
+      </mets:div>
+      <mets:div TYPE="page" ID="phys-page067" LABEL="67" ORDER="71">
+        <mets:fptr FILEID="file-page067"/>
+      </mets:div>
+      <mets:div TYPE="page" ID="phys-page068" LABEL="68" ORDER="72">
+        <mets:fptr FILEID="file-page068"/>
+      </mets:div>
+      <mets:div TYPE="page" ID="phys-page069" LABEL="69" ORDER="73">
+        <mets:fptr FILEID="file-page069"/>
+      </mets:div>
+      <mets:div TYPE="page" ID="phys-page070" LABEL="70" ORDER="74">
+        <mets:fptr FILEID="file-page070"/>
+      </mets:div>
+      <mets:div TYPE="page" ID="phys-page071" LABEL="71" ORDER="75">
+        <mets:fptr FILEID="file-page071"/>
+      </mets:div>
+      <mets:div TYPE="page" ID="phys-page072" LABEL="72" ORDER="76">
+        <mets:fptr FILEID="file-page072"/>
+      </mets:div>
+      <mets:div TYPE="page" ID="phys-page073" LABEL="73" ORDER="77">
+        <mets:fptr FILEID="file-page073"/>
+      </mets:div>
+      <mets:div TYPE="page" ID="phys-page074" LABEL="74" ORDER="78">
+        <mets:fptr FILEID="file-page074"/>
+      </mets:div>
+      <mets:div TYPE="page" ID="phys-page075" LABEL="75" ORDER="79">
+        <mets:fptr FILEID="file-page075"/>
+      </mets:div>
+      <mets:div TYPE="page" ID="phys-page076" LABEL="76" ORDER="80">
+        <mets:fptr FILEID="file-page076"/>
+      </mets:div>
+      <mets:div TYPE="page" ID="phys-page077" LABEL="77" ORDER="81">
+        <mets:fptr FILEID="file-page077"/>
+      </mets:div>
+      <mets:div TYPE="page" ID="phys-page078" LABEL="78" ORDER="82">
+        <mets:fptr FILEID="file-page078"/>
+      </mets:div>
+      <mets:div TYPE="page" ID="phys-page079" LABEL="79" ORDER="83">
+        <mets:fptr FILEID="file-page079"/>
+      </mets:div>
+      <mets:div TYPE="page" ID="phys-page080" LABEL="80" ORDER="84">
+        <mets:fptr FILEID="file-page080"/>
+      </mets:div>
+      <mets:div TYPE="page" ID="phys-page081" LABEL="81" ORDER="85">
+        <mets:fptr FILEID="file-page081"/>
+      </mets:div>
+      <mets:div TYPE="page" ID="phys-page082" LABEL="82" ORDER="86">
+        <mets:fptr FILEID="file-page082"/>
+      </mets:div>
+      <mets:div TYPE="page" ID="phys-page083" LABEL="83" ORDER="87">
+        <mets:fptr FILEID="file-page083"/>
+      </mets:div>
+      <mets:div TYPE="page" ID="phys-page084" LABEL="84" ORDER="88">
+        <mets:fptr FILEID="file-page084"/>
+      </mets:div>
+      <mets:div TYPE="page" ID="phys-page085" LABEL="85" ORDER="89">
+        <mets:fptr FILEID="file-page085"/>
+      </mets:div>
+      <mets:div TYPE="page" ID="phys-page086" LABEL="86" ORDER="90">
+        <mets:fptr FILEID="file-page086"/>
+      </mets:div>
+      <mets:div TYPE="page" ID="phys-page087" LABEL="87" ORDER="91">
+        <mets:fptr FILEID="file-page087"/>
+      </mets:div>
+      <mets:div TYPE="page" ID="phys-page088" LABEL="88" ORDER="92">
+        <mets:fptr FILEID="file-page088"/>
+      </mets:div>
+      <mets:div TYPE="page" ID="phys-page089" LABEL="89" ORDER="93">
+        <mets:fptr FILEID="file-page089"/>
+      </mets:div>
+      <mets:div TYPE="page" ID="phys-page090" LABEL="90" ORDER="94">
+        <mets:fptr FILEID="file-page090"/>
+      </mets:div>
+      <mets:div TYPE="page" ID="phys-page091" LABEL="91" ORDER="95">
+        <mets:fptr FILEID="file-page091"/>
+      </mets:div>
+      <mets:div TYPE="page" ID="phys-page092" LABEL="92" ORDER="96">
+        <mets:fptr FILEID="file-page092"/>
+      </mets:div>
+      <mets:div TYPE="page" ID="phys-page093" LABEL="93" ORDER="97">
+        <mets:fptr FILEID="file-page093"/>
+      </mets:div>
+      <mets:div TYPE="page" ID="phys-page094" LABEL="94" ORDER="98">
+        <mets:fptr FILEID="file-page094"/>
+      </mets:div>
+      <mets:div TYPE="page" ID="phys-page095" LABEL="95" ORDER="99">
+        <mets:fptr FILEID="file-page095"/>
+      </mets:div>
+      <mets:div TYPE="page" ID="phys-page096" LABEL="96" ORDER="100">
+        <mets:fptr FILEID="file-page096"/>
+      </mets:div>
+      <mets:div TYPE="page" ID="phys-page097" LABEL="97" ORDER="101">
+        <mets:fptr FILEID="file-page097"/>
+      </mets:div>
+      <mets:div TYPE="page" ID="phys-page098" LABEL="98" ORDER="102">
+        <mets:fptr FILEID="file-page098"/>
+      </mets:div>
+      <mets:div TYPE="page" ID="phys-page099" LABEL="99" ORDER="103">
+        <mets:fptr FILEID="file-page099"/>
+      </mets:div>
+      <mets:div TYPE="page" ID="phys-page100" LABEL="100" ORDER="104">
+        <mets:fptr FILEID="file-page100"/>
+      </mets:div>
+      <mets:div TYPE="page" ID="phys-page101" LABEL="101" ORDER="105">
+        <mets:fptr FILEID="file-page101"/>
+      </mets:div>
+      <mets:div TYPE="page" ID="phys-page102" LABEL="102" ORDER="106">
+        <mets:fptr FILEID="file-page102"/>
+      </mets:div>
+      <mets:div TYPE="page" ID="phys-page103" LABEL="103" ORDER="107">
+        <mets:fptr FILEID="file-page103"/>
+      </mets:div>
+      <mets:div TYPE="page" ID="phys-page104" LABEL="104" ORDER="108">
+        <mets:fptr FILEID="file-page104"/>
+      </mets:div>
+      <mets:div TYPE="page" ID="phys-page105" LABEL="105" ORDER="109">
+        <mets:fptr FILEID="file-page105"/>
+      </mets:div>
+      <mets:div TYPE="page" ID="phys-page106" LABEL="106" ORDER="110">
+        <mets:fptr FILEID="file-page106"/>
+      </mets:div>
+      <mets:div TYPE="page" ID="phys-page107" LABEL="107" ORDER="111">
+        <mets:fptr FILEID="file-page107"/>
+      </mets:div>
+      <mets:div TYPE="page" ID="phys-page108" LABEL="108" ORDER="112">
+        <mets:fptr FILEID="file-page108"/>
+      </mets:div>
+      <mets:div TYPE="page" ID="phys-page109" LABEL="109" ORDER="113">
+        <mets:fptr FILEID="file-page109"/>
+      </mets:div>
+      <mets:div TYPE="page" ID="phys-page110" LABEL="110" ORDER="114">
+        <mets:fptr FILEID="file-page110"/>
+      </mets:div>
+      <mets:div TYPE="page" ID="phys-page111" LABEL="111" ORDER="115">
+        <mets:fptr FILEID="file-page111"/>
+      </mets:div>
+      <mets:div TYPE="page" ID="phys-page112" LABEL="112" ORDER="116">
+        <mets:fptr FILEID="file-page112"/>
+      </mets:div>
+      <mets:div TYPE="page" ID="phys-page113" LABEL="113" ORDER="117">
+        <mets:fptr FILEID="file-page113"/>
+      </mets:div>
+      <mets:div TYPE="page" ID="phys-end-verso" LABEL="Hinteres Vorsatzpapier Verso" ORDER="118">
+        <mets:fptr FILEID="file-end-verso"/>
+      </mets:div>
+      <mets:div TYPE="page" ID="phys-end-recto" LABEL="Hinteres Vorsatzpapier Recto" ORDER="119">
+        <mets:fptr FILEID="file-end-recto"/>
+      </mets:div>
+      <mets:div TYPE="page" ID="phys-end" LABEL="Letzte Seite" ORDER="120">
+        <mets:fptr FILEID="file-end"/>
+      </mets:div>
+    </mets:div>
+  </mets:structMap>
+  <mets:structMap TYPE="logical">
+    <mets:div TYPE="monograph" LABEL="Hundert Schnurrpfeifereien" DMDID="dmd-1">
+            <mets:div TYPE="chapter" LABEL="Umschlag">
+        <mets:mptr LOCTYPE="OTHER" OTHERLOCTYPE="#phys-front"/>
+      </mets:div>
+      <mets:div TYPE="chapter" LABEL="Vorsatz">
+        <mets:mptr LOCTYPE="OTHER" OTHERLOCTYPE="#phys-front-verso"/>
+      </mets:div>
+      <mets:div TYPE="chapter" LABEL="Vorsatz">
+        <mets:mptr LOCTYPE="OTHER" OTHERLOCTYPE="#phys-front-recto"/>
+      </mets:div>
+      <mets:div TYPE="chapter" LABEL="1. Der Teller auf der Nadelspitze">
+        <mets:mptr LOCTYPE="OTHER" OTHERLOCTYPE="#phys-page003"/>
+      </mets:div>
+      <mets:div TYPE="chapter" LABEL="2. Der auf seiner Spitze stehende Bleistift">
+        <mets:mptr LOCTYPE="OTHER" OTHERLOCTYPE="#phys-page004"/>
+      </mets:div>
+      <mets:div TYPE="chapter" LABEL="3. Das auf der Flasche stehende Ei">
+        <mets:mptr LOCTYPE="OTHER" OTHERLOCTYPE="#phys-page005"/>
+      </mets:div>
+      <mets:div TYPE="chapter" LABEL="4. Die durchschnittene Birne">
+        <mets:mptr LOCTYPE="OTHER" OTHERLOCTYPE="#phys-page005"/>
+      </mets:div>
+      <mets:div TYPE="chapter" LABEL="5. Eine Stecknadel mit einer Nähnadel zu durchbohren">
+        <mets:mptr LOCTYPE="OTHER" OTHERLOCTYPE="#phys-page006"/>
+      </mets:div>
+      <mets:div TYPE="chapter" LABEL="6. Die balancierende Kaffeetasse">
+        <mets:mptr LOCTYPE="OTHER" OTHERLOCTYPE="#phys-page007"/>
+      </mets:div>
+      <mets:div TYPE="chapter" LABEL="7. Ein Einpfennigstück mit einer Nähnadel zu durchbohren">
+        <mets:mptr LOCTYPE="OTHER" OTHERLOCTYPE="#phys-page008"/>
+      </mets:div>
+      <mets:div TYPE="chapter" LABEL="8. Feuerschaufel und Feuerzange">
+        <mets:mptr LOCTYPE="OTHER" OTHERLOCTYPE="#phys-page009"/>
+      </mets:div>
+      <mets:div TYPE="chapter" LABEL="9. Der balancierende Teller">
+        <mets:mptr LOCTYPE="OTHER" OTHERLOCTYPE="#phys-page010"/>
+      </mets:div>
+      <mets:div TYPE="chapter" LABEL="10. Der balancierende Löffel. I.">
+        <mets:mptr LOCTYPE="OTHER" OTHERLOCTYPE="#phys-page011"/>
+      </mets:div>
+      <mets:div TYPE="chapter" LABEL="11. Der balancierende Kochlöffel. II.">
+        <mets:mptr LOCTYPE="OTHER" OTHERLOCTYPE="#phys-page011"/>
+      </mets:div>
+      <mets:div TYPE="chapter" LABEL="12. Die Flasche als Akrobat">
+        <mets:mptr LOCTYPE="OTHER" OTHERLOCTYPE="#phys-page012"/>
+      </mets:div>
+      <mets:div TYPE="chapter" LABEL="13. Die balancierenden Bleistifte">
+        <mets:mptr LOCTYPE="OTHER" OTHERLOCTYPE="#phys-page013"/>
+      </mets:div>
+      <mets:div TYPE="chapter" LABEL="14. Karaffe, Flasche und drei Gläser">
+        <mets:mptr LOCTYPE="OTHER" OTHERLOCTYPE="#phys-page014"/>
+      </mets:div>
+      <mets:div TYPE="chapter" LABEL="15. Eine Taucherglocke">
+        <mets:mptr LOCTYPE="OTHER" OTHERLOCTYPE="#phys-page015"/>
+      </mets:div>
+      <mets:div TYPE="chapter" LABEL="16. Das Glas mit dem dreifarbigen Inhalt">
+        <mets:mptr LOCTYPE="OTHER" OTHERLOCTYPE="#phys-page016"/>
+      </mets:div>
+      <mets:div TYPE="chapter" LABEL="17. Der kleine Vulkan">
+        <mets:mptr LOCTYPE="OTHER" OTHERLOCTYPE="#phys-page017"/>
+      </mets:div>
+      <mets:div TYPE="chapter" LABEL="18. Der Champagner-Teufel">
+        <mets:mptr LOCTYPE="OTHER" OTHERLOCTYPE="#phys-page018"/>
+      </mets:div>
+      <mets:div TYPE="chapter" LABEL="19. Das Weinfass und die Flasche">
+        <mets:mptr LOCTYPE="OTHER" OTHERLOCTYPE="#phys-page020"/>
+      </mets:div>
+      <mets:div TYPE="chapter" LABEL="20. Wasser in Wein zu verwandeln">
+        <mets:mptr LOCTYPE="OTHER" OTHERLOCTYPE="#phys-page021"/>
+      </mets:div>
+      <mets:div TYPE="chapter" LABEL="21. Der gehorsame Fisch">
+        <mets:mptr LOCTYPE="OTHER" OTHERLOCTYPE="#phys-page022"/>
+      </mets:div>
+      <mets:div TYPE="chapter" LABEL="22. Der kuriose Leuchter">
+        <mets:mptr LOCTYPE="OTHER" OTHERLOCTYPE="#phys-page023"/>
+      </mets:div>
+      <mets:div TYPE="chapter" LABEL="23. Seifenblasen und Kohlensäure">
+        <mets:mptr LOCTYPE="OTHER" OTHERLOCTYPE="#phys-page024"/>
+      </mets:div>
+      <mets:div TYPE="chapter" LABEL="24. Die Besenstiel-Briefwage">
+        <mets:mptr LOCTYPE="OTHER" OTHERLOCTYPE="#phys-page026"/>
+      </mets:div>
+      <mets:div TYPE="chapter" LABEL="25. Der Kampferskorpion">
+        <mets:mptr LOCTYPE="OTHER" OTHERLOCTYPE="#phys-page027"/>
+      </mets:div>
+      <mets:div TYPE="chapter" LABEL="26. Das Nuß-Wasserrad">
+        <mets:mptr LOCTYPE="OTHER" OTHERLOCTYPE="#phys-page028"/>
+      </mets:div>
+      <mets:div TYPE="chapter" LABEL="27. Das Heber-Wasserrad">
+        <mets:mptr LOCTYPE="OTHER" OTHERLOCTYPE="#phys-page029"/>
+      </mets:div>
+      <mets:div TYPE="chapter" LABEL="28. Das Strohhalm-Wasserrad">
+        <mets:mptr LOCTYPE="OTHER" OTHERLOCTYPE="#phys-page030"/>
+      </mets:div>
+      <mets:div TYPE="chapter" LABEL="29. Der schwimmende Fisch">
+        <mets:mptr LOCTYPE="OTHER" OTHERLOCTYPE="#phys-page032"/>
+      </mets:div>
+      <mets:div TYPE="chapter" LABEL="30. Das Dampfboot">
+        <mets:mptr LOCTYPE="OTHER" OTHERLOCTYPE="#phys-page033"/>
+      </mets:div>
+      <mets:div TYPE="chapter" LABEL="31. Ein Kanonenschuß">
+        <mets:mptr LOCTYPE="OTHER" OTHERLOCTYPE="#phys-page034"/>
+      </mets:div>
+      <mets:div TYPE="chapter" LABEL="32. Die lebendigen Wasserfiguren">
+        <mets:mptr LOCTYPE="OTHER" OTHERLOCTYPE="#phys-page036"/>
+      </mets:div>
+      <mets:div TYPE="chapter" LABEL="33. Die Kraft des Atems">
+        <mets:mptr LOCTYPE="OTHER" OTHERLOCTYPE="#phys-page037"/>
+      </mets:div>
+      <mets:div TYPE="chapter" LABEL="34. Der widerspenstige Pfropfen">
+        <mets:mptr LOCTYPE="OTHER" OTHERLOCTYPE="#phys-page038"/>
+      </mets:div>
+      <mets:div TYPE="chapter" LABEL="35. Der fliegende Schmetterling">
+        <mets:mptr LOCTYPE="OTHER" OTHERLOCTYPE="#phys-page039"/>
+      </mets:div>
+      <mets:div TYPE="chapter" LABEL="36. Die Münze im Glase">
+        <mets:mptr LOCTYPE="OTHER" OTHERLOCTYPE="#phys-page040"/>
+      </mets:div>
+      <mets:div TYPE="chapter" LABEL="37. Die Centrifugalkraft">
+        <mets:mptr LOCTYPE="OTHER" OTHERLOCTYPE="#phys-page041"/>
+      </mets:div>
+      <mets:div TYPE="chapter" LABEL="38. Das tanzende Ei">
+        <mets:mptr LOCTYPE="OTHER" OTHERLOCTYPE="#phys-page042"/>
+      </mets:div>
+      <mets:div TYPE="chapter" LABEL="39. Der Luftdruck">
+        <mets:mptr LOCTYPE="OTHER" OTHERLOCTYPE="#phys-page043"/>
+      </mets:div>
+      <mets:div TYPE="chapter" LABEL="40. Der Nagel in der Flasche">
+        <mets:mptr LOCTYPE="OTHER" OTHERLOCTYPE="#phys-page045"/>
+      </mets:div>
+      <mets:div TYPE="chapter" LABEL="41. Ein Glas mit Hilfe einer gefüllten Flasche zu leeren">
+        <mets:mptr LOCTYPE="OTHER" OTHERLOCTYPE="#phys-page046"/>
+      </mets:div>
+      <mets:div TYPE="chapter" LABEL="42. Ein Kunststück mit einem Lampenglas">
+        <mets:mptr LOCTYPE="OTHER" OTHERLOCTYPE="#phys-page047"/>
+      </mets:div>
+      <mets:div TYPE="chapter" LABEL="43. Ein gefülltes Glas mit der flachen Hand zu heben">
+        <mets:mptr LOCTYPE="OTHER" OTHERLOCTYPE="#phys-page049"/>
+      </mets:div>
+      <mets:div TYPE="chapter" LABEL="44. Das merkwürdige Pendel">
+        <mets:mptr LOCTYPE="OTHER" OTHERLOCTYPE="#phys-page050"/>
+      </mets:div>
+      <mets:div TYPE="chapter" LABEL="45. Veränderungen einer Seifenblase">
+        <mets:mptr LOCTYPE="OTHER" OTHERLOCTYPE="#phys-page051"/>
+      </mets:div>
+      <mets:div TYPE="chapter" LABEL="46. Das Aufhängen ohne Faden">
+        <mets:mptr LOCTYPE="OTHER" OTHERLOCTYPE="#phys-page053"/>
+      </mets:div>
+      <mets:div TYPE="chapter" LABEL="47. Die Hand in Wasser zu tauchen, ohne sie zu benetzen">
+        <mets:mptr LOCTYPE="OTHER" OTHERLOCTYPE="#phys-page054"/>
+      </mets:div>
+      <mets:div TYPE="chapter" LABEL="48. Schwimmende Nadeln">
+        <mets:mptr LOCTYPE="OTHER" OTHERLOCTYPE="#phys-page055"/>
+      </mets:div>
+      <mets:div TYPE="chapter" LABEL="49. Einigkeit macht stark">
+        <mets:mptr LOCTYPE="OTHER" OTHERLOCTYPE="#phys-page056"/>
+      </mets:div>
+      <mets:div TYPE="chapter" LABEL="50. Das Auge im Nacken">
+        <mets:mptr LOCTYPE="OTHER" OTHERLOCTYPE="#phys-page057"/>
+      </mets:div>
+      <mets:div TYPE="chapter" LABEL="51. Das Theater im Spiegel">
+        <mets:mptr LOCTYPE="OTHER" OTHERLOCTYPE="#phys-page058"/>
+      </mets:div>
+      <mets:div TYPE="chapter" LABEL="52. Lebendige Schatten">
+        <mets:mptr LOCTYPE="OTHER" OTHERLOCTYPE="#phys-page059"/>
+      </mets:div>
+      <mets:div TYPE="chapter" LABEL="53. Farbige Schatten">
+        <mets:mptr LOCTYPE="OTHER" OTHERLOCTYPE="#phys-page060"/>
+      </mets:div>
+      <mets:div TYPE="chapter" LABEL="54. Der dreifarbige Stern">
+        <mets:mptr LOCTYPE="OTHER" OTHERLOCTYPE="#phys-page061"/>
+      </mets:div>
+      <mets:div TYPE="chapter" LABEL="55. Der Hampelmann im Spiegel">
+        <mets:mptr LOCTYPE="OTHER" OTHERLOCTYPE="#phys-page063"/>
+      </mets:div>
+      <mets:div TYPE="chapter" LABEL="56. Die Umdrehung der Erde">
+        <mets:mptr LOCTYPE="OTHER" OTHERLOCTYPE="#phys-page064"/>
+      </mets:div>
+      <mets:div TYPE="chapter" LABEL="57. Chinesische Schatten">
+        <mets:mptr LOCTYPE="OTHER" OTHERLOCTYPE="#phys-page064"/>
+      </mets:div>
+      <mets:div TYPE="chapter" LABEL="58. Rotierende Stecknadeln">
+        <mets:mptr LOCTYPE="OTHER" OTHERLOCTYPE="#phys-page065"/>
+      </mets:div>
+      <mets:div TYPE="chapter" LABEL="59. Die Münze in der Schale">
+        <mets:mptr LOCTYPE="OTHER" OTHERLOCTYPE="#phys-page067"/>
+      </mets:div>
+      <mets:div TYPE="chapter" LABEL="60. Der Löffel-Reflektor">
+        <mets:mptr LOCTYPE="OTHER" OTHERLOCTYPE="#phys-page068"/>
+      </mets:div>
+      <mets:div TYPE="chapter" LABEL="61. Eine Familienlotterie">
+        <mets:mptr LOCTYPE="OTHER" OTHERLOCTYPE="#phys-page068"/>
+      </mets:div>
+      <mets:div TYPE="chapter" LABEL="62. Augentäuschung. I.">
+        <mets:mptr LOCTYPE="OTHER" OTHERLOCTYPE="#phys-page070"/>
+      </mets:div>
+      <mets:div TYPE="chapter" LABEL="63. Augentäuschung. II.">
+        <mets:mptr LOCTYPE="OTHER" OTHERLOCTYPE="#phys-page071"/>
+      </mets:div>
+      <mets:div TYPE="chapter" LABEL="64. Der zersprungene Spiegel">
+        <mets:mptr LOCTYPE="OTHER" OTHERLOCTYPE="#phys-page072"/>
+      </mets:div>
+      <mets:div TYPE="chapter" LABEL="65. Die kleinen Equilibristen">
+        <mets:mptr LOCTYPE="OTHER" OTHERLOCTYPE="#phys-page073"/>
+      </mets:div>
+      <mets:div TYPE="chapter" LABEL="66. Das elektrisierte Papier">
+        <mets:mptr LOCTYPE="OTHER" OTHERLOCTYPE="#phys-page074"/>
+      </mets:div>
+      <mets:div TYPE="chapter" LABEL="67. Ein Lampencylinder als Elektrisiermaschine">
+        <mets:mptr LOCTYPE="OTHER" OTHERLOCTYPE="#phys-page075"/>
+      </mets:div>
+      <mets:div TYPE="chapter" LABEL="68. Oersteds Experiment">
+        <mets:mptr LOCTYPE="OTHER" OTHERLOCTYPE="#phys-page076"/>
+      </mets:div>
+      <mets:div TYPE="chapter" LABEL="69. Tantalusqualen">
+        <mets:mptr LOCTYPE="OTHER" OTHERLOCTYPE="#phys-page078"/>
+      </mets:div>
+      <mets:div TYPE="chapter" LABEL="70. Die schwierige Anzündung eines Lichtes">
+        <mets:mptr LOCTYPE="OTHER" OTHERLOCTYPE="#phys-page079"/>
+      </mets:div>
+      <mets:div TYPE="chapter" LABEL="71. Unter einem Besenstiel hindurchzukriechen">
+        <mets:mptr LOCTYPE="OTHER" OTHERLOCTYPE="#phys-page079"/>
+      </mets:div>
+      <mets:div TYPE="chapter" LABEL="72. Die Damensteine">
+        <mets:mptr LOCTYPE="OTHER" OTHERLOCTYPE="#phys-page080"/>
+      </mets:div>
+      <mets:div TYPE="chapter" LABEL="73. Ein Taburett zu heben">
+        <mets:mptr LOCTYPE="OTHER" OTHERLOCTYPE="#phys-page082"/>
+      </mets:div>
+      <mets:div TYPE="chapter" LABEL="74. Drei Streichhölzer mit einem Streichholz zu heben">
+        <mets:mptr LOCTYPE="OTHER" OTHERLOCTYPE="#phys-page083"/>
+      </mets:div>
+      <mets:div TYPE="chapter" LABEL="75. Die Streichholzbrücke">
+        <mets:mptr LOCTYPE="OTHER" OTHERLOCTYPE="#phys-page084"/>
+      </mets:div>
+      <mets:div TYPE="chapter" LABEL="76. Der Streichholztelegraph">
+        <mets:mptr LOCTYPE="OTHER" OTHERLOCTYPE="#phys-page085"/>
+      </mets:div>
+      <mets:div TYPE="chapter" LABEL="77. Fünfzehn Streichhölzer mit einem Streichholz aufzuheben">
+        <mets:mptr LOCTYPE="OTHER" OTHERLOCTYPE="#phys-page086"/>
+      </mets:div>
+      <mets:div TYPE="chapter" LABEL="78. Ein Wassertropfen als Bewegkraft">
+        <mets:mptr LOCTYPE="OTHER" OTHERLOCTYPE="#phys-page087"/>
+      </mets:div>
+      <mets:div TYPE="chapter" LABEL="79. Die fünf Strohhalme">
+        <mets:mptr LOCTYPE="OTHER" OTHERLOCTYPE="#phys-page088"/>
+      </mets:div>
+      <mets:div TYPE="chapter" LABEL="80. Höllenmaschine">
+        <mets:mptr LOCTYPE="OTHER" OTHERLOCTYPE="#phys-page088"/>
+      </mets:div>
+      <mets:div TYPE="chapter" LABEL="81. Ein Zweipfennigstück auf einer Nadelspitze zur Umdrehung zu bringen">
+        <mets:mptr LOCTYPE="OTHER" OTHERLOCTYPE="#phys-page090"/>
+      </mets:div>
+      <mets:div TYPE="chapter" LABEL="82. Kleine Wurfspieße">
+        <mets:mptr LOCTYPE="OTHER" OTHERLOCTYPE="#phys-page091"/>
+      </mets:div>
+      <mets:div TYPE="chapter" LABEL="83. Ein Lampencylinder als Cigarettenraucher">
+        <mets:mptr LOCTYPE="OTHER" OTHERLOCTYPE="#phys-page092"/>
+      </mets:div>
+      <mets:div TYPE="chapter" LABEL="84. Gläserpyramiden">
+        <mets:mptr LOCTYPE="OTHER" OTHERLOCTYPE="#phys-page093"/>
+      </mets:div>
+      <mets:div TYPE="chapter" LABEL="85. Die drei Champagnergläser">
+        <mets:mptr LOCTYPE="OTHER" OTHERLOCTYPE="#phys-page094"/>
+      </mets:div>
+      <mets:div TYPE="chapter" LABEL="86. Die Flasche auf den Schlüsseln">
+        <mets:mptr LOCTYPE="OTHER" OTHERLOCTYPE="#phys-page095"/>
+      </mets:div>
+      <mets:div TYPE="chapter" LABEL="87. Ein Schüsselstativ">
+        <mets:mptr LOCTYPE="OTHER" OTHERLOCTYPE="#phys-page096"/>
+      </mets:div>
+      <mets:div TYPE="chapter" LABEL="88. Die Bindfadenwage">
+        <mets:mptr LOCTYPE="OTHER" OTHERLOCTYPE="#phys-page096"/>
+      </mets:div>
+      <mets:div TYPE="chapter" LABEL="89. Die Küchenschnellwage">
+        <mets:mptr LOCTYPE="OTHER" OTHERLOCTYPE="#phys-page098"/>
+      </mets:div>
+      <mets:div TYPE="chapter" LABEL="90. Eine Flaschenwasserwage">
+        <mets:mptr LOCTYPE="OTHER" OTHERLOCTYPE="#phys-page099"/>
+      </mets:div>
+      <mets:div TYPE="chapter" LABEL="91. Eine Kartonwage als Ersaß für die Wasserwage">
+        <mets:mptr LOCTYPE="OTHER" OTHERLOCTYPE="#phys-page100"/>
+      </mets:div>
+      <mets:div TYPE="chapter" LABEL="92. Die Feder Robinsons">
+        <mets:mptr LOCTYPE="OTHER" OTHERLOCTYPE="#phys-page101"/>
+      </mets:div>
+      <mets:div TYPE="chapter" LABEL="93. Leuchter und Uhrstativ">
+        <mets:mptr LOCTYPE="OTHER" OTHERLOCTYPE="#phys-page102"/>
+      </mets:div>
+      <mets:div TYPE="chapter" LABEL="94. Die geheimnisvolle Kugel">
+        <mets:mptr LOCTYPE="OTHER" OTHERLOCTYPE="#phys-page103"/>
+      </mets:div>
+      <mets:div TYPE="chapter" LABEL="95. Die kleinen Pyrotechniker">
+        <mets:mptr LOCTYPE="OTHER" OTHERLOCTYPE="#phys-page103"/>
+      </mets:div>
+      <mets:div TYPE="chapter" LABEL="96. Der Nußrosenkranz">
+        <mets:mptr LOCTYPE="OTHER" OTHERLOCTYPE="#phys-page104"/>
+      </mets:div>
+      <mets:div TYPE="chapter" LABEL="97. Unbewußte Bewegungen">
+        <mets:mptr LOCTYPE="OTHER" OTHERLOCTYPE="#phys-page105"/>
+      </mets:div>
+      <mets:div TYPE="chapter" LABEL="98. Durch eine Spielkarte hindurchzukriechen">
+        <mets:mptr LOCTYPE="OTHER" OTHERLOCTYPE="#phys-page106"/>
+      </mets:div>
+      <mets:div TYPE="chapter" LABEL="99. Ein Zerstäuber">
+        <mets:mptr LOCTYPE="OTHER" OTHERLOCTYPE="#phys-page107"/>
+      </mets:div>
+      <mets:div TYPE="chapter" LABEL="100. Handschattenbilder">
+        <mets:mptr LOCTYPE="OTHER" OTHERLOCTYPE="#phys-page108"/>
+      </mets:div>
+      <mets:div TYPE="chapter" LABEL="Inhalt">
+        <mets:mptr LOCTYPE="OTHER" OTHERLOCTYPE="#phys-page111"/>
+      </mets:div>
+      <mets:div TYPE="chapter" LABEL="Inhalt (Fortsetzung)">
+        <mets:mptr LOCTYPE="OTHER" OTHERLOCTYPE="#phys-page112"/>
+      </mets:div>
+      <mets:div TYPE="chapter" LABEL="Nachsatz">
+        <mets:mptr LOCTYPE="OTHER" OTHERLOCTYPE="#phys-end-verso"/>
+      </mets:div>
+      <mets:div TYPE="chapter" LABEL="Nachsatz">
+        <mets:mptr LOCTYPE="OTHER" OTHERLOCTYPE="#phys-end-recto"/>
+      </mets:div>
+      <mets:div TYPE="chapter" LABEL="Rückendeckel">
+        <mets:mptr LOCTYPE="OTHER" OTHERLOCTYPE="#phys-end"/>
+      </mets:div>
+    </mets:div>
+  </mets:structMap>
+</mets:mets>

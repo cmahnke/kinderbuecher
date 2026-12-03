@@ -1,0 +1,172 @@
+<?xml version="1.0" encoding="utf-8"?>
+<mets:mets xmlns:mets="http://www.loc.gov/METS/"
+           xmlns:xlink="http://www.w3.org/1999/xlink"
+           xmlns:mods="http://www.loc.gov/mods/v3"
+           xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+           xsi:schemaLocation="http://www.loc.gov/METS/ http://www.loc.gov/standards/mets/version112/mets.xsd http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-7.xsd"
+           OBJID="https://xn--kinderbcher-zhb.projektemacher.org/post/ringel-ringel-reihe/"
+           LABEL="Ringel Ringel Reihe"
+           TYPE="monograph">
+  <mets:metsHdr CREATEDATE="2026-12-03T01:58:54Z" RECORDSTATUS="complete">
+    <mets:agent ROLE="CREATOR" TYPE="ORGANIZATION">
+      <mets:name>Kinderbücher</mets:name>
+    </mets:agent>
+    <mets:altRecordID TYPE="IIIF manifest">https://xn--kinderbcher-zhb.projektemacher.org/post/ringel-ringel-reihe/manifest.json</mets:altRecordID>
+  </mets:metsHdr>
+  <mets:dmdSec ID="dmd-1">
+    <mets:mdWrap MDTYPE="MODS" MDTYPEVERSION="3.7">
+      <mets:xmlData>
+        <mods:mods version="3.7">
+          <mods:titleInfo>
+            <mods:title>Ringel Ringel Reihe</mods:title>
+          </mods:titleInfo>
+          <mods:typeOfResource>text</mods:typeOfResource>
+          <mods:originInfo>
+            <mods:dateIssued keyDate="yes" encoding="w3cdtf">1915</mods:dateIssued>
+          </mods:originInfo>
+          <mods:language>
+            <mods:languageTerm type="code" authority="iso639-2b">ger</mods:languageTerm>
+          </mods:language>
+          <mods:abstract>&#34;Ringel Ringel Reihe&#34; mit Bildern von Maria Hohneck erschien im Verlag von Jos. Scholz, Mainz, vor 1915.</mods:abstract>
+          <mods:relatedItem type="host">
+            <mods:titleInfo>
+              <mods:title>Kinderbücher</mods:title>
+            </mods:titleInfo>
+            <mods:identifier type="uri">https://xn--kinderbcher-zhb.projektemacher.org/</mods:identifier>
+          </mods:relatedItem>
+          <mods:identifier type="uri">https://xn--kinderbcher-zhb.projektemacher.org/post/ringel-ringel-reihe/</mods:identifier>
+          <mods:recordInfo>
+            <mods:recordContentSource>Kinderbücher</mods:recordContentSource>
+            <mods:recordIdentifier>https://xn--kinderbcher-zhb.projektemacher.org/post/ringel-ringel-reihe/</mods:recordIdentifier>
+          </mods:recordInfo>
+        </mods:mods>
+      </mets:xmlData>
+    </mets:mdWrap>
+  </mets:dmdSec>
+  <mets:fileSec>
+    <mets:fileGrp USE="DEFAULT">
+      <mets:file ID="file-front" MIMETYPE="image/jpeg" SEQ="1">
+        <mets:FLocat LOCTYPE="URL" xlink:href="https://static.projektemacher.org/kinderbuecher/post/ringel-ringel-reihe/front/full/full/0/default.jpg"/>
+      </mets:file>
+      <mets:file ID="file-page001" MIMETYPE="image/jpeg" SEQ="2">
+        <mets:FLocat LOCTYPE="URL" xlink:href="https://static.projektemacher.org/kinderbuecher/post/ringel-ringel-reihe/page001/full/full/0/default.jpg"/>
+      </mets:file>
+      <mets:file ID="file-page002" MIMETYPE="image/jpeg" SEQ="3">
+        <mets:FLocat LOCTYPE="URL" xlink:href="https://static.projektemacher.org/kinderbuecher/post/ringel-ringel-reihe/page002/full/full/0/default.jpg"/>
+      </mets:file>
+      <mets:file ID="file-page003" MIMETYPE="image/jpeg" SEQ="4">
+        <mets:FLocat LOCTYPE="URL" xlink:href="https://static.projektemacher.org/kinderbuecher/post/ringel-ringel-reihe/page003/full/full/0/default.jpg"/>
+      </mets:file>
+      <mets:file ID="file-page004" MIMETYPE="image/jpeg" SEQ="5">
+        <mets:FLocat LOCTYPE="URL" xlink:href="https://static.projektemacher.org/kinderbuecher/post/ringel-ringel-reihe/page004/full/full/0/default.jpg"/>
+      </mets:file>
+      <mets:file ID="file-page005" MIMETYPE="image/jpeg" SEQ="6">
+        <mets:FLocat LOCTYPE="URL" xlink:href="https://static.projektemacher.org/kinderbuecher/post/ringel-ringel-reihe/page005/full/full/0/default.jpg"/>
+      </mets:file>
+      <mets:file ID="file-page006" MIMETYPE="image/jpeg" SEQ="7">
+        <mets:FLocat LOCTYPE="URL" xlink:href="https://static.projektemacher.org/kinderbuecher/post/ringel-ringel-reihe/page006/full/full/0/default.jpg"/>
+      </mets:file>
+      <mets:file ID="file-page007" MIMETYPE="image/jpeg" SEQ="8">
+        <mets:FLocat LOCTYPE="URL" xlink:href="https://static.projektemacher.org/kinderbuecher/post/ringel-ringel-reihe/page007/full/full/0/default.jpg"/>
+      </mets:file>
+      <mets:file ID="file-page008" MIMETYPE="image/jpeg" SEQ="9">
+        <mets:FLocat LOCTYPE="URL" xlink:href="https://static.projektemacher.org/kinderbuecher/post/ringel-ringel-reihe/page008/full/full/0/default.jpg"/>
+      </mets:file>
+      <mets:file ID="file-back" MIMETYPE="image/jpeg" SEQ="10">
+        <mets:FLocat LOCTYPE="URL" xlink:href="https://static.projektemacher.org/kinderbuecher/post/ringel-ringel-reihe/back/full/full/0/default.jpg"/>
+      </mets:file>
+    </mets:fileGrp>
+  </mets:fileSec>
+  <mets:structMap TYPE="physical">
+    <mets:div TYPE="monograph" LABEL="Ringel Ringel Reihe" DMDID="dmd-1">
+      <mets:div TYPE="page" ID="phys-front" LABEL="Vorderansicht" ORDER="1">
+        <mets:fptr FILEID="file-front"/>
+      </mets:div>
+      <mets:div TYPE="page" ID="phys-page001" LABEL="uncounted" ORDER="2">
+        <mets:fptr FILEID="file-page001"/>
+      </mets:div>
+      <mets:div TYPE="page" ID="phys-page002" LABEL="uncounted" ORDER="3">
+        <mets:fptr FILEID="file-page002"/>
+      </mets:div>
+      <mets:div TYPE="page" ID="phys-page003" LABEL="uncounted" ORDER="4">
+        <mets:fptr FILEID="file-page003"/>
+      </mets:div>
+      <mets:div TYPE="page" ID="phys-page004" LABEL="uncounted" ORDER="5">
+        <mets:fptr FILEID="file-page004"/>
+      </mets:div>
+      <mets:div TYPE="page" ID="phys-page005" LABEL="uncounted" ORDER="6">
+        <mets:fptr FILEID="file-page005"/>
+      </mets:div>
+      <mets:div TYPE="page" ID="phys-page006" LABEL="uncounted" ORDER="7">
+        <mets:fptr FILEID="file-page006"/>
+      </mets:div>
+      <mets:div TYPE="page" ID="phys-page007" LABEL="uncounted" ORDER="8">
+        <mets:fptr FILEID="file-page007"/>
+      </mets:div>
+      <mets:div TYPE="page" ID="phys-page008" LABEL="uncounted" ORDER="9">
+        <mets:fptr FILEID="file-page008"/>
+      </mets:div>
+      <mets:div TYPE="page" ID="phys-back" LABEL="uncounted" ORDER="10">
+        <mets:fptr FILEID="file-back"/>
+      </mets:div>
+    </mets:div>
+  </mets:structMap>
+  <mets:structMap TYPE="logical">
+    <mets:div TYPE="monograph" LABEL="Ringel Ringel Reihe" DMDID="dmd-1">
+            <mets:div TYPE="chapter" LABEL="Umschlag">
+        <mets:mptr LOCTYPE="OTHER" OTHERLOCTYPE="#phys-front"/>
+      </mets:div>
+      <mets:div TYPE="chapter" LABEL="Häschen in der Grube saß und schlief.">
+        <mets:mptr LOCTYPE="OTHER" OTHERLOCTYPE="#phys-page001"/>
+      </mets:div>
+      <mets:div TYPE="chapter" LABEL="Storch, Storch, Langbein,">
+        <mets:mptr LOCTYPE="OTHER" OTHERLOCTYPE="#phys-page001"/>
+      </mets:div>
+      <mets:div TYPE="chapter" LABEL="Ringel, Ringel, Reihe!">
+        <mets:mptr LOCTYPE="OTHER" OTHERLOCTYPE="#phys-page002"/>
+      </mets:div>
+      <mets:div TYPE="chapter" LABEL="Spannenlanger Hanfel, muddicke Dirn,">
+        <mets:mptr LOCTYPE="OTHER" OTHERLOCTYPE="#phys-page002"/>
+      </mets:div>
+      <mets:div TYPE="chapter" LABEL="Schlaf, Kindchen, schlaf,">
+        <mets:mptr LOCTYPE="OTHER" OTHERLOCTYPE="#phys-page003"/>
+      </mets:div>
+      <mets:div TYPE="chapter" LABEL="ABC,">
+        <mets:mptr LOCTYPE="OTHER" OTHERLOCTYPE="#phys-page003"/>
+      </mets:div>
+      <mets:div TYPE="chapter" LABEL="Schneck im Haus,">
+        <mets:mptr LOCTYPE="OTHER" OTHERLOCTYPE="#phys-page004"/>
+      </mets:div>
+      <mets:div TYPE="chapter" LABEL="Tanz, Kindlein, tanz!">
+        <mets:mptr LOCTYPE="OTHER" OTHERLOCTYPE="#phys-page004"/>
+      </mets:div>
+      <mets:div TYPE="chapter" LABEL="Eio Popeio, was raschelt im Stroh?">
+        <mets:mptr LOCTYPE="OTHER" OTHERLOCTYPE="#phys-page005"/>
+      </mets:div>
+      <mets:div TYPE="chapter" LABEL="Bauer, bind den Pudel an,">
+        <mets:mptr LOCTYPE="OTHER" OTHERLOCTYPE="#phys-page005"/>
+      </mets:div>
+      <mets:div TYPE="chapter" LABEL="Muh, muh, muh!">
+        <mets:mptr LOCTYPE="OTHER" OTHERLOCTYPE="#phys-page006"/>
+      </mets:div>
+      <mets:div TYPE="chapter" LABEL="Backe, backe Kuchen,">
+        <mets:mptr LOCTYPE="OTHER" OTHERLOCTYPE="#phys-page006"/>
+      </mets:div>
+      <mets:div TYPE="chapter" LABEL="Eia popeia, schlags Gickelchen tot,">
+        <mets:mptr LOCTYPE="OTHER" OTHERLOCTYPE="#phys-page007"/>
+      </mets:div>
+      <mets:div TYPE="chapter" LABEL="Es regnet, es regnet,">
+        <mets:mptr LOCTYPE="OTHER" OTHERLOCTYPE="#phys-page007"/>
+      </mets:div>
+      <mets:div TYPE="chapter" LABEL="Maikäfer, flieg,">
+        <mets:mptr LOCTYPE="OTHER" OTHERLOCTYPE="#phys-page008"/>
+      </mets:div>
+      <mets:div TYPE="chapter" LABEL="Ihr Diener.">
+        <mets:mptr LOCTYPE="OTHER" OTHERLOCTYPE="#phys-page008"/>
+      </mets:div>
+      <mets:div TYPE="chapter" LABEL="Rückendeckel">
+        <mets:mptr LOCTYPE="OTHER" OTHERLOCTYPE="#phys-back"/>
+      </mets:div>
+    </mets:div>
+  </mets:structMap>
+</mets:mets>

@@ -1,0 +1,412 @@
+<?xml version="1.0" encoding="utf-8"?>
+<mets:mets xmlns:mets="http://www.loc.gov/METS/"
+           xmlns:xlink="http://www.w3.org/1999/xlink"
+           xmlns:mods="http://www.loc.gov/mods/v3"
+           xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+           xsi:schemaLocation="http://www.loc.gov/METS/ http://www.loc.gov/standards/mets/version112/mets.xsd http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-7.xsd"
+           OBJID="https://xn--kinderbcher-zhb.projektemacher.org/post/fliegende-untertassen/"
+           LABEL="Fliegende Untertassen"
+           TYPE="monograph">
+  <mets:metsHdr CREATEDATE="2026-12-03T01:58:54Z" RECORDSTATUS="complete">
+    <mets:agent ROLE="CREATOR" TYPE="ORGANIZATION">
+      <mets:name>Kinderbücher</mets:name>
+    </mets:agent>
+    <mets:altRecordID TYPE="IIIF manifest">https://xn--kinderbcher-zhb.projektemacher.org/post/fliegende-untertassen/manifest.json</mets:altRecordID>
+  </mets:metsHdr>
+  <mets:dmdSec ID="dmd-1">
+    <mets:mdWrap MDTYPE="MODS" MDTYPEVERSION="3.7">
+      <mets:xmlData>
+        <mods:mods version="3.7">
+          <mods:titleInfo>
+            <mods:title>Fliegende Untertassen</mods:title>
+          </mods:titleInfo>
+          <mods:typeOfResource>text</mods:typeOfResource>
+          <mods:originInfo>
+            <mods:dateIssued keyDate="yes" encoding="w3cdtf">1953</mods:dateIssued>
+          </mods:originInfo>
+          <mods:language>
+            <mods:languageTerm type="code" authority="iso639-2b">ger</mods:languageTerm>
+          </mods:language>
+          <mods:abstract>&#34;Fliegende Untertassen&#34; von Rolf Strehl, erschienen ca. 1953 - 1955 bei Oldenkott, Rees.</mods:abstract>
+          <mods:relatedItem type="host">
+            <mods:titleInfo>
+              <mods:title>Kinderbücher</mods:title>
+            </mods:titleInfo>
+            <mods:identifier type="uri">https://xn--kinderbcher-zhb.projektemacher.org/</mods:identifier>
+          </mods:relatedItem>
+          <mods:identifier type="uri">https://xn--kinderbcher-zhb.projektemacher.org/post/fliegende-untertassen/</mods:identifier>
+          <mods:recordInfo>
+            <mods:recordContentSource>Kinderbücher</mods:recordContentSource>
+            <mods:recordIdentifier>https://xn--kinderbcher-zhb.projektemacher.org/post/fliegende-untertassen/</mods:recordIdentifier>
+          </mods:recordInfo>
+        </mods:mods>
+      </mets:xmlData>
+    </mets:mdWrap>
+  </mets:dmdSec>
+  <mets:fileSec>
+    <mets:fileGrp USE="DEFAULT">
+      <mets:file ID="file-front" MIMETYPE="image/jpeg" SEQ="1">
+        <mets:FLocat LOCTYPE="URL" xlink:href="https://static.projektemacher.org/kinderbuecher/post/fliegende-untertassen/front/full/full/0/default.jpg"/>
+      </mets:file>
+      <mets:file ID="file-front-verso" MIMETYPE="image/jpeg" SEQ="2">
+        <mets:FLocat LOCTYPE="URL" xlink:href="https://static.projektemacher.org/kinderbuecher/post/fliegende-untertassen/front-verso/full/full/0/default.jpg"/>
+      </mets:file>
+      <mets:file ID="file-page001" MIMETYPE="image/jpeg" SEQ="3">
+        <mets:FLocat LOCTYPE="URL" xlink:href="https://static.projektemacher.org/kinderbuecher/post/fliegende-untertassen/page001/full/full/0/default.jpg"/>
+      </mets:file>
+      <mets:file ID="file-page002" MIMETYPE="image/jpeg" SEQ="4">
+        <mets:FLocat LOCTYPE="URL" xlink:href="https://static.projektemacher.org/kinderbuecher/post/fliegende-untertassen/page002/full/full/0/default.jpg"/>
+      </mets:file>
+      <mets:file ID="file-page003" MIMETYPE="image/jpeg" SEQ="5">
+        <mets:FLocat LOCTYPE="URL" xlink:href="https://static.projektemacher.org/kinderbuecher/post/fliegende-untertassen/page003/full/full/0/default.jpg"/>
+      </mets:file>
+      <mets:file ID="file-page004" MIMETYPE="image/jpeg" SEQ="6">
+        <mets:FLocat LOCTYPE="URL" xlink:href="https://static.projektemacher.org/kinderbuecher/post/fliegende-untertassen/page004/full/full/0/default.jpg"/>
+      </mets:file>
+      <mets:file ID="file-page005" MIMETYPE="image/jpeg" SEQ="7">
+        <mets:FLocat LOCTYPE="URL" xlink:href="https://static.projektemacher.org/kinderbuecher/post/fliegende-untertassen/page005/full/full/0/default.jpg"/>
+      </mets:file>
+      <mets:file ID="file-page006" MIMETYPE="image/jpeg" SEQ="8">
+        <mets:FLocat LOCTYPE="URL" xlink:href="https://static.projektemacher.org/kinderbuecher/post/fliegende-untertassen/page006/full/full/0/default.jpg"/>
+      </mets:file>
+      <mets:file ID="file-page007" MIMETYPE="image/jpeg" SEQ="9">
+        <mets:FLocat LOCTYPE="URL" xlink:href="https://static.projektemacher.org/kinderbuecher/post/fliegende-untertassen/page007/full/full/0/default.jpg"/>
+      </mets:file>
+      <mets:file ID="file-page008" MIMETYPE="image/jpeg" SEQ="10">
+        <mets:FLocat LOCTYPE="URL" xlink:href="https://static.projektemacher.org/kinderbuecher/post/fliegende-untertassen/page008/full/full/0/default.jpg"/>
+      </mets:file>
+      <mets:file ID="file-page009" MIMETYPE="image/jpeg" SEQ="11">
+        <mets:FLocat LOCTYPE="URL" xlink:href="https://static.projektemacher.org/kinderbuecher/post/fliegende-untertassen/page009/full/full/0/default.jpg"/>
+      </mets:file>
+      <mets:file ID="file-page010" MIMETYPE="image/jpeg" SEQ="12">
+        <mets:FLocat LOCTYPE="URL" xlink:href="https://static.projektemacher.org/kinderbuecher/post/fliegende-untertassen/page010/full/full/0/default.jpg"/>
+      </mets:file>
+      <mets:file ID="file-page011" MIMETYPE="image/jpeg" SEQ="13">
+        <mets:FLocat LOCTYPE="URL" xlink:href="https://static.projektemacher.org/kinderbuecher/post/fliegende-untertassen/page011/full/full/0/default.jpg"/>
+      </mets:file>
+      <mets:file ID="file-page012" MIMETYPE="image/jpeg" SEQ="14">
+        <mets:FLocat LOCTYPE="URL" xlink:href="https://static.projektemacher.org/kinderbuecher/post/fliegende-untertassen/page012/full/full/0/default.jpg"/>
+      </mets:file>
+      <mets:file ID="file-page013" MIMETYPE="image/jpeg" SEQ="15">
+        <mets:FLocat LOCTYPE="URL" xlink:href="https://static.projektemacher.org/kinderbuecher/post/fliegende-untertassen/page013/full/full/0/default.jpg"/>
+      </mets:file>
+      <mets:file ID="file-page014" MIMETYPE="image/jpeg" SEQ="16">
+        <mets:FLocat LOCTYPE="URL" xlink:href="https://static.projektemacher.org/kinderbuecher/post/fliegende-untertassen/page014/full/full/0/default.jpg"/>
+      </mets:file>
+      <mets:file ID="file-page015" MIMETYPE="image/jpeg" SEQ="17">
+        <mets:FLocat LOCTYPE="URL" xlink:href="https://static.projektemacher.org/kinderbuecher/post/fliegende-untertassen/page015/full/full/0/default.jpg"/>
+      </mets:file>
+      <mets:file ID="file-page016" MIMETYPE="image/jpeg" SEQ="18">
+        <mets:FLocat LOCTYPE="URL" xlink:href="https://static.projektemacher.org/kinderbuecher/post/fliegende-untertassen/page016/full/full/0/default.jpg"/>
+      </mets:file>
+      <mets:file ID="file-page017" MIMETYPE="image/jpeg" SEQ="19">
+        <mets:FLocat LOCTYPE="URL" xlink:href="https://static.projektemacher.org/kinderbuecher/post/fliegende-untertassen/page017/full/full/0/default.jpg"/>
+      </mets:file>
+      <mets:file ID="file-page018" MIMETYPE="image/jpeg" SEQ="20">
+        <mets:FLocat LOCTYPE="URL" xlink:href="https://static.projektemacher.org/kinderbuecher/post/fliegende-untertassen/page018/full/full/0/default.jpg"/>
+      </mets:file>
+      <mets:file ID="file-page019" MIMETYPE="image/jpeg" SEQ="21">
+        <mets:FLocat LOCTYPE="URL" xlink:href="https://static.projektemacher.org/kinderbuecher/post/fliegende-untertassen/page019/full/full/0/default.jpg"/>
+      </mets:file>
+      <mets:file ID="file-page020" MIMETYPE="image/jpeg" SEQ="22">
+        <mets:FLocat LOCTYPE="URL" xlink:href="https://static.projektemacher.org/kinderbuecher/post/fliegende-untertassen/page020/full/full/0/default.jpg"/>
+      </mets:file>
+      <mets:file ID="file-page021" MIMETYPE="image/jpeg" SEQ="23">
+        <mets:FLocat LOCTYPE="URL" xlink:href="https://static.projektemacher.org/kinderbuecher/post/fliegende-untertassen/page021/full/full/0/default.jpg"/>
+      </mets:file>
+      <mets:file ID="file-page022" MIMETYPE="image/jpeg" SEQ="24">
+        <mets:FLocat LOCTYPE="URL" xlink:href="https://static.projektemacher.org/kinderbuecher/post/fliegende-untertassen/page022/full/full/0/default.jpg"/>
+      </mets:file>
+      <mets:file ID="file-page023" MIMETYPE="image/jpeg" SEQ="25">
+        <mets:FLocat LOCTYPE="URL" xlink:href="https://static.projektemacher.org/kinderbuecher/post/fliegende-untertassen/page023/full/full/0/default.jpg"/>
+      </mets:file>
+      <mets:file ID="file-page024" MIMETYPE="image/jpeg" SEQ="26">
+        <mets:FLocat LOCTYPE="URL" xlink:href="https://static.projektemacher.org/kinderbuecher/post/fliegende-untertassen/page024/full/full/0/default.jpg"/>
+      </mets:file>
+      <mets:file ID="file-page025" MIMETYPE="image/jpeg" SEQ="27">
+        <mets:FLocat LOCTYPE="URL" xlink:href="https://static.projektemacher.org/kinderbuecher/post/fliegende-untertassen/page025/full/full/0/default.jpg"/>
+      </mets:file>
+      <mets:file ID="file-page026" MIMETYPE="image/jpeg" SEQ="28">
+        <mets:FLocat LOCTYPE="URL" xlink:href="https://static.projektemacher.org/kinderbuecher/post/fliegende-untertassen/page026/full/full/0/default.jpg"/>
+      </mets:file>
+      <mets:file ID="file-page027" MIMETYPE="image/jpeg" SEQ="29">
+        <mets:FLocat LOCTYPE="URL" xlink:href="https://static.projektemacher.org/kinderbuecher/post/fliegende-untertassen/page027/full/full/0/default.jpg"/>
+      </mets:file>
+      <mets:file ID="file-page028" MIMETYPE="image/jpeg" SEQ="30">
+        <mets:FLocat LOCTYPE="URL" xlink:href="https://static.projektemacher.org/kinderbuecher/post/fliegende-untertassen/page028/full/full/0/default.jpg"/>
+      </mets:file>
+      <mets:file ID="file-page029" MIMETYPE="image/jpeg" SEQ="31">
+        <mets:FLocat LOCTYPE="URL" xlink:href="https://static.projektemacher.org/kinderbuecher/post/fliegende-untertassen/page029/full/full/0/default.jpg"/>
+      </mets:file>
+      <mets:file ID="file-page030" MIMETYPE="image/jpeg" SEQ="32">
+        <mets:FLocat LOCTYPE="URL" xlink:href="https://static.projektemacher.org/kinderbuecher/post/fliegende-untertassen/page030/full/full/0/default.jpg"/>
+      </mets:file>
+      <mets:file ID="file-page031" MIMETYPE="image/jpeg" SEQ="33">
+        <mets:FLocat LOCTYPE="URL" xlink:href="https://static.projektemacher.org/kinderbuecher/post/fliegende-untertassen/page031/full/full/0/default.jpg"/>
+      </mets:file>
+      <mets:file ID="file-page032" MIMETYPE="image/jpeg" SEQ="34">
+        <mets:FLocat LOCTYPE="URL" xlink:href="https://static.projektemacher.org/kinderbuecher/post/fliegende-untertassen/page032/full/full/0/default.jpg"/>
+      </mets:file>
+      <mets:file ID="file-page033" MIMETYPE="image/jpeg" SEQ="35">
+        <mets:FLocat LOCTYPE="URL" xlink:href="https://static.projektemacher.org/kinderbuecher/post/fliegende-untertassen/page033/full/full/0/default.jpg"/>
+      </mets:file>
+      <mets:file ID="file-page034" MIMETYPE="image/jpeg" SEQ="36">
+        <mets:FLocat LOCTYPE="URL" xlink:href="https://static.projektemacher.org/kinderbuecher/post/fliegende-untertassen/page034/full/full/0/default.jpg"/>
+      </mets:file>
+      <mets:file ID="file-page035" MIMETYPE="image/jpeg" SEQ="37">
+        <mets:FLocat LOCTYPE="URL" xlink:href="https://static.projektemacher.org/kinderbuecher/post/fliegende-untertassen/page035/full/full/0/default.jpg"/>
+      </mets:file>
+      <mets:file ID="file-page036" MIMETYPE="image/jpeg" SEQ="38">
+        <mets:FLocat LOCTYPE="URL" xlink:href="https://static.projektemacher.org/kinderbuecher/post/fliegende-untertassen/page036/full/full/0/default.jpg"/>
+      </mets:file>
+      <mets:file ID="file-page037" MIMETYPE="image/jpeg" SEQ="39">
+        <mets:FLocat LOCTYPE="URL" xlink:href="https://static.projektemacher.org/kinderbuecher/post/fliegende-untertassen/page037/full/full/0/default.jpg"/>
+      </mets:file>
+      <mets:file ID="file-page038" MIMETYPE="image/jpeg" SEQ="40">
+        <mets:FLocat LOCTYPE="URL" xlink:href="https://static.projektemacher.org/kinderbuecher/post/fliegende-untertassen/page038/full/full/0/default.jpg"/>
+      </mets:file>
+      <mets:file ID="file-page039" MIMETYPE="image/jpeg" SEQ="41">
+        <mets:FLocat LOCTYPE="URL" xlink:href="https://static.projektemacher.org/kinderbuecher/post/fliegende-untertassen/page039/full/full/0/default.jpg"/>
+      </mets:file>
+      <mets:file ID="file-page040" MIMETYPE="image/jpeg" SEQ="42">
+        <mets:FLocat LOCTYPE="URL" xlink:href="https://static.projektemacher.org/kinderbuecher/post/fliegende-untertassen/page040/full/full/0/default.jpg"/>
+      </mets:file>
+      <mets:file ID="file-page041" MIMETYPE="image/jpeg" SEQ="43">
+        <mets:FLocat LOCTYPE="URL" xlink:href="https://static.projektemacher.org/kinderbuecher/post/fliegende-untertassen/page041/full/full/0/default.jpg"/>
+      </mets:file>
+      <mets:file ID="file-page042" MIMETYPE="image/jpeg" SEQ="44">
+        <mets:FLocat LOCTYPE="URL" xlink:href="https://static.projektemacher.org/kinderbuecher/post/fliegende-untertassen/page042/full/full/0/default.jpg"/>
+      </mets:file>
+      <mets:file ID="file-page043" MIMETYPE="image/jpeg" SEQ="45">
+        <mets:FLocat LOCTYPE="URL" xlink:href="https://static.projektemacher.org/kinderbuecher/post/fliegende-untertassen/page043/full/full/0/default.jpg"/>
+      </mets:file>
+      <mets:file ID="file-page044" MIMETYPE="image/jpeg" SEQ="46">
+        <mets:FLocat LOCTYPE="URL" xlink:href="https://static.projektemacher.org/kinderbuecher/post/fliegende-untertassen/page044/full/full/0/default.jpg"/>
+      </mets:file>
+      <mets:file ID="file-page045" MIMETYPE="image/jpeg" SEQ="47">
+        <mets:FLocat LOCTYPE="URL" xlink:href="https://static.projektemacher.org/kinderbuecher/post/fliegende-untertassen/page045/full/full/0/default.jpg"/>
+      </mets:file>
+      <mets:file ID="file-page046" MIMETYPE="image/jpeg" SEQ="48">
+        <mets:FLocat LOCTYPE="URL" xlink:href="https://static.projektemacher.org/kinderbuecher/post/fliegende-untertassen/page046/full/full/0/default.jpg"/>
+      </mets:file>
+      <mets:file ID="file-page047" MIMETYPE="image/jpeg" SEQ="49">
+        <mets:FLocat LOCTYPE="URL" xlink:href="https://static.projektemacher.org/kinderbuecher/post/fliegende-untertassen/page047/full/full/0/default.jpg"/>
+      </mets:file>
+      <mets:file ID="file-page048" MIMETYPE="image/jpeg" SEQ="50">
+        <mets:FLocat LOCTYPE="URL" xlink:href="https://static.projektemacher.org/kinderbuecher/post/fliegende-untertassen/page048/full/full/0/default.jpg"/>
+      </mets:file>
+      <mets:file ID="file-page049" MIMETYPE="image/jpeg" SEQ="51">
+        <mets:FLocat LOCTYPE="URL" xlink:href="https://static.projektemacher.org/kinderbuecher/post/fliegende-untertassen/page049/full/full/0/default.jpg"/>
+      </mets:file>
+      <mets:file ID="file-page050" MIMETYPE="image/jpeg" SEQ="52">
+        <mets:FLocat LOCTYPE="URL" xlink:href="https://static.projektemacher.org/kinderbuecher/post/fliegende-untertassen/page050/full/full/0/default.jpg"/>
+      </mets:file>
+      <mets:file ID="file-end-recto" MIMETYPE="image/jpeg" SEQ="53">
+        <mets:FLocat LOCTYPE="URL" xlink:href="https://static.projektemacher.org/kinderbuecher/post/fliegende-untertassen/end-recto/full/full/0/default.jpg"/>
+      </mets:file>
+      <mets:file ID="file-back" MIMETYPE="image/jpeg" SEQ="54">
+        <mets:FLocat LOCTYPE="URL" xlink:href="https://static.projektemacher.org/kinderbuecher/post/fliegende-untertassen/back/full/full/0/default.jpg"/>
+      </mets:file>
+    </mets:fileGrp>
+  </mets:fileSec>
+  <mets:structMap TYPE="physical">
+    <mets:div TYPE="monograph" LABEL="Fliegende Untertassen" DMDID="dmd-1">
+      <mets:div TYPE="page" ID="phys-front" LABEL="Vorderansicht" ORDER="1">
+        <mets:fptr FILEID="file-front"/>
+      </mets:div>
+      <mets:div TYPE="page" ID="phys-front-verso" LABEL="uncounted" ORDER="2">
+        <mets:fptr FILEID="file-front-verso"/>
+      </mets:div>
+      <mets:div TYPE="page" ID="phys-page001" LABEL="uncounted" ORDER="3">
+        <mets:fptr FILEID="file-page001"/>
+      </mets:div>
+      <mets:div TYPE="page" ID="phys-page002" LABEL="uncounted" ORDER="4">
+        <mets:fptr FILEID="file-page002"/>
+      </mets:div>
+      <mets:div TYPE="page" ID="phys-page003" LABEL="uncounted" ORDER="5">
+        <mets:fptr FILEID="file-page003"/>
+      </mets:div>
+      <mets:div TYPE="page" ID="phys-page004" LABEL="uncounted" ORDER="6">
+        <mets:fptr FILEID="file-page004"/>
+      </mets:div>
+      <mets:div TYPE="page" ID="phys-page005" LABEL="5" ORDER="7">
+        <mets:fptr FILEID="file-page005"/>
+      </mets:div>
+      <mets:div TYPE="page" ID="phys-page006" LABEL="6" ORDER="8">
+        <mets:fptr FILEID="file-page006"/>
+      </mets:div>
+      <mets:div TYPE="page" ID="phys-page007" LABEL="7" ORDER="9">
+        <mets:fptr FILEID="file-page007"/>
+      </mets:div>
+      <mets:div TYPE="page" ID="phys-page008" LABEL="8" ORDER="10">
+        <mets:fptr FILEID="file-page008"/>
+      </mets:div>
+      <mets:div TYPE="page" ID="phys-page009" LABEL="9" ORDER="11">
+        <mets:fptr FILEID="file-page009"/>
+      </mets:div>
+      <mets:div TYPE="page" ID="phys-page010" LABEL="10" ORDER="12">
+        <mets:fptr FILEID="file-page010"/>
+      </mets:div>
+      <mets:div TYPE="page" ID="phys-page011" LABEL="11" ORDER="13">
+        <mets:fptr FILEID="file-page011"/>
+      </mets:div>
+      <mets:div TYPE="page" ID="phys-page012" LABEL="12" ORDER="14">
+        <mets:fptr FILEID="file-page012"/>
+      </mets:div>
+      <mets:div TYPE="page" ID="phys-page013" LABEL="13" ORDER="15">
+        <mets:fptr FILEID="file-page013"/>
+      </mets:div>
+      <mets:div TYPE="page" ID="phys-page014" LABEL="14" ORDER="16">
+        <mets:fptr FILEID="file-page014"/>
+      </mets:div>
+      <mets:div TYPE="page" ID="phys-page015" LABEL="15" ORDER="17">
+        <mets:fptr FILEID="file-page015"/>
+      </mets:div>
+      <mets:div TYPE="page" ID="phys-page016" LABEL="16" ORDER="18">
+        <mets:fptr FILEID="file-page016"/>
+      </mets:div>
+      <mets:div TYPE="page" ID="phys-page017" LABEL="17" ORDER="19">
+        <mets:fptr FILEID="file-page017"/>
+      </mets:div>
+      <mets:div TYPE="page" ID="phys-page018" LABEL="18" ORDER="20">
+        <mets:fptr FILEID="file-page018"/>
+      </mets:div>
+      <mets:div TYPE="page" ID="phys-page019" LABEL="19" ORDER="21">
+        <mets:fptr FILEID="file-page019"/>
+      </mets:div>
+      <mets:div TYPE="page" ID="phys-page020" LABEL="20" ORDER="22">
+        <mets:fptr FILEID="file-page020"/>
+      </mets:div>
+      <mets:div TYPE="page" ID="phys-page021" LABEL="21" ORDER="23">
+        <mets:fptr FILEID="file-page021"/>
+      </mets:div>
+      <mets:div TYPE="page" ID="phys-page022" LABEL="22" ORDER="24">
+        <mets:fptr FILEID="file-page022"/>
+      </mets:div>
+      <mets:div TYPE="page" ID="phys-page023" LABEL="23" ORDER="25">
+        <mets:fptr FILEID="file-page023"/>
+      </mets:div>
+      <mets:div TYPE="page" ID="phys-page024" LABEL="24" ORDER="26">
+        <mets:fptr FILEID="file-page024"/>
+      </mets:div>
+      <mets:div TYPE="page" ID="phys-page025" LABEL="25" ORDER="27">
+        <mets:fptr FILEID="file-page025"/>
+      </mets:div>
+      <mets:div TYPE="page" ID="phys-page026" LABEL="26" ORDER="28">
+        <mets:fptr FILEID="file-page026"/>
+      </mets:div>
+      <mets:div TYPE="page" ID="phys-page027" LABEL="27" ORDER="29">
+        <mets:fptr FILEID="file-page027"/>
+      </mets:div>
+      <mets:div TYPE="page" ID="phys-page028" LABEL="28" ORDER="30">
+        <mets:fptr FILEID="file-page028"/>
+      </mets:div>
+      <mets:div TYPE="page" ID="phys-page029" LABEL="29" ORDER="31">
+        <mets:fptr FILEID="file-page029"/>
+      </mets:div>
+      <mets:div TYPE="page" ID="phys-page030" LABEL="30" ORDER="32">
+        <mets:fptr FILEID="file-page030"/>
+      </mets:div>
+      <mets:div TYPE="page" ID="phys-page031" LABEL="31" ORDER="33">
+        <mets:fptr FILEID="file-page031"/>
+      </mets:div>
+      <mets:div TYPE="page" ID="phys-page032" LABEL="32" ORDER="34">
+        <mets:fptr FILEID="file-page032"/>
+      </mets:div>
+      <mets:div TYPE="page" ID="phys-page033" LABEL="33" ORDER="35">
+        <mets:fptr FILEID="file-page033"/>
+      </mets:div>
+      <mets:div TYPE="page" ID="phys-page034" LABEL="34" ORDER="36">
+        <mets:fptr FILEID="file-page034"/>
+      </mets:div>
+      <mets:div TYPE="page" ID="phys-page035" LABEL="35" ORDER="37">
+        <mets:fptr FILEID="file-page035"/>
+      </mets:div>
+      <mets:div TYPE="page" ID="phys-page036" LABEL="36" ORDER="38">
+        <mets:fptr FILEID="file-page036"/>
+      </mets:div>
+      <mets:div TYPE="page" ID="phys-page037" LABEL="37" ORDER="39">
+        <mets:fptr FILEID="file-page037"/>
+      </mets:div>
+      <mets:div TYPE="page" ID="phys-page038" LABEL="38" ORDER="40">
+        <mets:fptr FILEID="file-page038"/>
+      </mets:div>
+      <mets:div TYPE="page" ID="phys-page039" LABEL="39" ORDER="41">
+        <mets:fptr FILEID="file-page039"/>
+      </mets:div>
+      <mets:div TYPE="page" ID="phys-page040" LABEL="40" ORDER="42">
+        <mets:fptr FILEID="file-page040"/>
+      </mets:div>
+      <mets:div TYPE="page" ID="phys-page041" LABEL="41" ORDER="43">
+        <mets:fptr FILEID="file-page041"/>
+      </mets:div>
+      <mets:div TYPE="page" ID="phys-page042" LABEL="42" ORDER="44">
+        <mets:fptr FILEID="file-page042"/>
+      </mets:div>
+      <mets:div TYPE="page" ID="phys-page043" LABEL="43" ORDER="45">
+        <mets:fptr FILEID="file-page043"/>
+      </mets:div>
+      <mets:div TYPE="page" ID="phys-page044" LABEL="44" ORDER="46">
+        <mets:fptr FILEID="file-page044"/>
+      </mets:div>
+      <mets:div TYPE="page" ID="phys-page045" LABEL="45" ORDER="47">
+        <mets:fptr FILEID="file-page045"/>
+      </mets:div>
+      <mets:div TYPE="page" ID="phys-page046" LABEL="46" ORDER="48">
+        <mets:fptr FILEID="file-page046"/>
+      </mets:div>
+      <mets:div TYPE="page" ID="phys-page047" LABEL="47" ORDER="49">
+        <mets:fptr FILEID="file-page047"/>
+      </mets:div>
+      <mets:div TYPE="page" ID="phys-page048" LABEL="48" ORDER="50">
+        <mets:fptr FILEID="file-page048"/>
+      </mets:div>
+      <mets:div TYPE="page" ID="phys-page049" LABEL="49" ORDER="51">
+        <mets:fptr FILEID="file-page049"/>
+      </mets:div>
+      <mets:div TYPE="page" ID="phys-page050" LABEL="50" ORDER="52">
+        <mets:fptr FILEID="file-page050"/>
+      </mets:div>
+      <mets:div TYPE="page" ID="phys-end-recto" LABEL="uncounted" ORDER="53">
+        <mets:fptr FILEID="file-end-recto"/>
+      </mets:div>
+      <mets:div TYPE="page" ID="phys-back" LABEL="uncounted" ORDER="54">
+        <mets:fptr FILEID="file-back"/>
+      </mets:div>
+    </mets:div>
+  </mets:structMap>
+  <mets:structMap TYPE="logical">
+    <mets:div TYPE="monograph" LABEL="Fliegende Untertassen" DMDID="dmd-1">
+            <mets:div TYPE="chapter" LABEL="Umschlag">
+        <mets:mptr LOCTYPE="OTHER" OTHERLOCTYPE="#phys-front"/>
+      </mets:div>
+      <mets:div TYPE="chapter" LABEL="Vorsatz">
+        <mets:mptr LOCTYPE="OTHER" OTHERLOCTYPE="#phys-front-verso"/>
+      </mets:div>
+      <mets:div TYPE="chapter" LABEL="Rolf Strehl: Fliegende Untertassen — Ein Geheimnis geistert um die Welt">
+        <mets:mptr LOCTYPE="OTHER" OTHERLOCTYPE="#phys-page001"/>
+      </mets:div>
+      <mets:div TYPE="chapter" LABEL="Vorwort">
+        <mets:mptr LOCTYPE="OTHER" OTHERLOCTYPE="#phys-page003"/>
+      </mets:div>
+      <mets:div TYPE="chapter" LABEL="Werden die „Untertassen“ wirklich von Lebewesen gesteuert …">
+        <mets:mptr LOCTYPE="OTHER" OTHERLOCTYPE="#phys-page009"/>
+      </mets:div>
+      <mets:div TYPE="chapter" LABEL="Würden Lebewesen von anderen Sternen eine Landung auf unserer Erde vorbereiten …">
+        <mets:mptr LOCTYPE="OTHER" OTHERLOCTYPE="#phys-page019"/>
+      </mets:div>
+      <mets:div TYPE="chapter" LABEL="Eine Panik brach in New York aus, als die Rundfunkhörer 1937 ahnungslos ihr Radio einschalteten …">
+        <mets:mptr LOCTYPE="OTHER" OTHERLOCTYPE="#phys-page029"/>
+      </mets:div>
+      <mets:div TYPE="chapter" LABEL="Ein Raumschiff von der Erde landet auf einem anderen Planeten …">
+        <mets:mptr LOCTYPE="OTHER" OTHERLOCTYPE="#phys-page039"/>
+      </mets:div>
+      <mets:div TYPE="chapter" LABEL="Nachsatz">
+        <mets:mptr LOCTYPE="OTHER" OTHERLOCTYPE="#phys-end-recto"/>
+      </mets:div>
+      <mets:div TYPE="chapter" LABEL="Rückendeckel">
+        <mets:mptr LOCTYPE="OTHER" OTHERLOCTYPE="#phys-back"/>
+      </mets:div>
+    </mets:div>
+  </mets:structMap>
+</mets:mets>
