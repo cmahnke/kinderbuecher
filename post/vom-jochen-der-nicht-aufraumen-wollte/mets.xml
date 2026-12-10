@@ -1,0 +1,268 @@
+<?xml version="1.0" encoding="utf-8"?>
+<mets:mets xmlns:mets="http://www.loc.gov/METS/"
+           xmlns:xlink="http://www.w3.org/1999/xlink"
+           xmlns:mods="http://www.loc.gov/mods/v3"
+           xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+           xsi:schemaLocation="http://www.loc.gov/METS/ http://www.loc.gov/standards/mets/version112/mets.xsd http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-7.xsd"
+           OBJID="https://xn--kinderbcher-zhb.projektemacher.org/post/vom-jochen-der-nicht-aufraumen-wollte/"
+           LABEL="Vom Jochen, der nicht aufräumen wollte"
+           TYPE="monograph">
+  <mets:metsHdr CREATEDATE="2026-12-10T03:04:49Z" RECORDSTATUS="complete">
+    <mets:agent ROLE="CREATOR" TYPE="ORGANIZATION">
+      <mets:name>Kinderbücher</mets:name>
+    </mets:agent>
+    <mets:altRecordID TYPE="IIIF manifest">https://xn--kinderbcher-zhb.projektemacher.org/post/vom-jochen-der-nicht-aufraumen-wollte/manifest.json</mets:altRecordID>
+  </mets:metsHdr>
+  <mets:dmdSec ID="dmd-1">
+    <mets:mdWrap MDTYPE="MODS" MDTYPEVERSION="3.7">
+      <mets:xmlData>
+        <mods:mods version="3.7">
+          <mods:titleInfo>
+            <mods:title>Vom Jochen, der nicht aufräumen wollte</mods:title>
+          </mods:titleInfo>
+          <mods:typeOfResource>text</mods:typeOfResource>
+          <mods:originInfo>
+            <mods:dateIssued keyDate="yes" encoding="w3cdtf">1959</mods:dateIssued>
+          </mods:originInfo>
+          <mods:language>
+            <mods:languageTerm type="code" authority="iso639-2b">ger</mods:languageTerm>
+          </mods:language>
+          <mods:abstract>&#34;Vom Jochen, der nicht aufräumen wollte&#34; von Edith Bergner, illustriert von Ingeborg Meyer-Rey, 3. Auflage, erschienen 1959 im Kinderbuchverlag, Berlin.</mods:abstract>
+          <mods:relatedItem type="host">
+            <mods:titleInfo>
+              <mods:title>Kinderbücher</mods:title>
+            </mods:titleInfo>
+            <mods:identifier type="uri">https://xn--kinderbcher-zhb.projektemacher.org/</mods:identifier>
+          </mods:relatedItem>
+          <mods:identifier type="uri">https://xn--kinderbcher-zhb.projektemacher.org/post/vom-jochen-der-nicht-aufraumen-wollte/</mods:identifier>
+          <mods:recordInfo>
+            <mods:recordContentSource>Kinderbücher</mods:recordContentSource>
+            <mods:recordIdentifier>https://xn--kinderbcher-zhb.projektemacher.org/post/vom-jochen-der-nicht-aufraumen-wollte/</mods:recordIdentifier>
+          </mods:recordInfo>
+        </mods:mods>
+      </mets:xmlData>
+    </mets:mdWrap>
+  </mets:dmdSec>
+  <mets:fileSec>
+    <mets:fileGrp USE="DEFAULT">
+      <mets:file ID="file-front" MIMETYPE="image/jpeg" SEQ="1">
+        <mets:FLocat LOCTYPE="URL" xlink:href="https://static.projektemacher.org/kinderbuecher/post/vom-jochen-der-nicht-aufraumen-wollte/front/full/full/0/default.jpg"/>
+      </mets:file>
+      <mets:file ID="file-front-verso" MIMETYPE="image/jpeg" SEQ="2">
+        <mets:FLocat LOCTYPE="URL" xlink:href="https://static.projektemacher.org/kinderbuecher/post/vom-jochen-der-nicht-aufraumen-wollte/front-verso/full/full/0/default.jpg"/>
+      </mets:file>
+      <mets:file ID="file-title" MIMETYPE="image/jpeg" SEQ="3">
+        <mets:FLocat LOCTYPE="URL" xlink:href="https://static.projektemacher.org/kinderbuecher/post/vom-jochen-der-nicht-aufraumen-wollte/title/full/full/0/default.jpg"/>
+      </mets:file>
+      <mets:file ID="file-page001" MIMETYPE="image/jpeg" SEQ="4">
+        <mets:FLocat LOCTYPE="URL" xlink:href="https://static.projektemacher.org/kinderbuecher/post/vom-jochen-der-nicht-aufraumen-wollte/page001/full/full/0/default.jpg"/>
+      </mets:file>
+      <mets:file ID="file-page002" MIMETYPE="image/jpeg" SEQ="5">
+        <mets:FLocat LOCTYPE="URL" xlink:href="https://static.projektemacher.org/kinderbuecher/post/vom-jochen-der-nicht-aufraumen-wollte/page002/full/full/0/default.jpg"/>
+      </mets:file>
+      <mets:file ID="file-page003" MIMETYPE="image/jpeg" SEQ="6">
+        <mets:FLocat LOCTYPE="URL" xlink:href="https://static.projektemacher.org/kinderbuecher/post/vom-jochen-der-nicht-aufraumen-wollte/page003/full/full/0/default.jpg"/>
+      </mets:file>
+      <mets:file ID="file-page004" MIMETYPE="image/jpeg" SEQ="7">
+        <mets:FLocat LOCTYPE="URL" xlink:href="https://static.projektemacher.org/kinderbuecher/post/vom-jochen-der-nicht-aufraumen-wollte/page004/full/full/0/default.jpg"/>
+      </mets:file>
+      <mets:file ID="file-page005" MIMETYPE="image/jpeg" SEQ="8">
+        <mets:FLocat LOCTYPE="URL" xlink:href="https://static.projektemacher.org/kinderbuecher/post/vom-jochen-der-nicht-aufraumen-wollte/page005/full/full/0/default.jpg"/>
+      </mets:file>
+      <mets:file ID="file-page006" MIMETYPE="image/jpeg" SEQ="9">
+        <mets:FLocat LOCTYPE="URL" xlink:href="https://static.projektemacher.org/kinderbuecher/post/vom-jochen-der-nicht-aufraumen-wollte/page006/full/full/0/default.jpg"/>
+      </mets:file>
+      <mets:file ID="file-page007" MIMETYPE="image/jpeg" SEQ="10">
+        <mets:FLocat LOCTYPE="URL" xlink:href="https://static.projektemacher.org/kinderbuecher/post/vom-jochen-der-nicht-aufraumen-wollte/page007/full/full/0/default.jpg"/>
+      </mets:file>
+      <mets:file ID="file-page008" MIMETYPE="image/jpeg" SEQ="11">
+        <mets:FLocat LOCTYPE="URL" xlink:href="https://static.projektemacher.org/kinderbuecher/post/vom-jochen-der-nicht-aufraumen-wollte/page008/full/full/0/default.jpg"/>
+      </mets:file>
+      <mets:file ID="file-page009" MIMETYPE="image/jpeg" SEQ="12">
+        <mets:FLocat LOCTYPE="URL" xlink:href="https://static.projektemacher.org/kinderbuecher/post/vom-jochen-der-nicht-aufraumen-wollte/page009/full/full/0/default.jpg"/>
+      </mets:file>
+      <mets:file ID="file-page010" MIMETYPE="image/jpeg" SEQ="13">
+        <mets:FLocat LOCTYPE="URL" xlink:href="https://static.projektemacher.org/kinderbuecher/post/vom-jochen-der-nicht-aufraumen-wollte/page010/full/full/0/default.jpg"/>
+      </mets:file>
+      <mets:file ID="file-page011" MIMETYPE="image/jpeg" SEQ="14">
+        <mets:FLocat LOCTYPE="URL" xlink:href="https://static.projektemacher.org/kinderbuecher/post/vom-jochen-der-nicht-aufraumen-wollte/page011/full/full/0/default.jpg"/>
+      </mets:file>
+      <mets:file ID="file-page012" MIMETYPE="image/jpeg" SEQ="15">
+        <mets:FLocat LOCTYPE="URL" xlink:href="https://static.projektemacher.org/kinderbuecher/post/vom-jochen-der-nicht-aufraumen-wollte/page012/full/full/0/default.jpg"/>
+      </mets:file>
+      <mets:file ID="file-page013" MIMETYPE="image/jpeg" SEQ="16">
+        <mets:FLocat LOCTYPE="URL" xlink:href="https://static.projektemacher.org/kinderbuecher/post/vom-jochen-der-nicht-aufraumen-wollte/page013/full/full/0/default.jpg"/>
+      </mets:file>
+      <mets:file ID="file-page014" MIMETYPE="image/jpeg" SEQ="17">
+        <mets:FLocat LOCTYPE="URL" xlink:href="https://static.projektemacher.org/kinderbuecher/post/vom-jochen-der-nicht-aufraumen-wollte/page014/full/full/0/default.jpg"/>
+      </mets:file>
+      <mets:file ID="file-page015" MIMETYPE="image/jpeg" SEQ="18">
+        <mets:FLocat LOCTYPE="URL" xlink:href="https://static.projektemacher.org/kinderbuecher/post/vom-jochen-der-nicht-aufraumen-wollte/page015/full/full/0/default.jpg"/>
+      </mets:file>
+      <mets:file ID="file-page016" MIMETYPE="image/jpeg" SEQ="19">
+        <mets:FLocat LOCTYPE="URL" xlink:href="https://static.projektemacher.org/kinderbuecher/post/vom-jochen-der-nicht-aufraumen-wollte/page016/full/full/0/default.jpg"/>
+      </mets:file>
+      <mets:file ID="file-page017" MIMETYPE="image/jpeg" SEQ="20">
+        <mets:FLocat LOCTYPE="URL" xlink:href="https://static.projektemacher.org/kinderbuecher/post/vom-jochen-der-nicht-aufraumen-wollte/page017/full/full/0/default.jpg"/>
+      </mets:file>
+      <mets:file ID="file-page018" MIMETYPE="image/jpeg" SEQ="21">
+        <mets:FLocat LOCTYPE="URL" xlink:href="https://static.projektemacher.org/kinderbuecher/post/vom-jochen-der-nicht-aufraumen-wollte/page018/full/full/0/default.jpg"/>
+      </mets:file>
+      <mets:file ID="file-page019" MIMETYPE="image/jpeg" SEQ="22">
+        <mets:FLocat LOCTYPE="URL" xlink:href="https://static.projektemacher.org/kinderbuecher/post/vom-jochen-der-nicht-aufraumen-wollte/page019/full/full/0/default.jpg"/>
+      </mets:file>
+      <mets:file ID="file-page020" MIMETYPE="image/jpeg" SEQ="23">
+        <mets:FLocat LOCTYPE="URL" xlink:href="https://static.projektemacher.org/kinderbuecher/post/vom-jochen-der-nicht-aufraumen-wollte/page020/full/full/0/default.jpg"/>
+      </mets:file>
+      <mets:file ID="file-page021" MIMETYPE="image/jpeg" SEQ="24">
+        <mets:FLocat LOCTYPE="URL" xlink:href="https://static.projektemacher.org/kinderbuecher/post/vom-jochen-der-nicht-aufraumen-wollte/page021/full/full/0/default.jpg"/>
+      </mets:file>
+      <mets:file ID="file-page022" MIMETYPE="image/jpeg" SEQ="25">
+        <mets:FLocat LOCTYPE="URL" xlink:href="https://static.projektemacher.org/kinderbuecher/post/vom-jochen-der-nicht-aufraumen-wollte/page022/full/full/0/default.jpg"/>
+      </mets:file>
+      <mets:file ID="file-page023" MIMETYPE="image/jpeg" SEQ="26">
+        <mets:FLocat LOCTYPE="URL" xlink:href="https://static.projektemacher.org/kinderbuecher/post/vom-jochen-der-nicht-aufraumen-wollte/page023/full/full/0/default.jpg"/>
+      </mets:file>
+      <mets:file ID="file-page024" MIMETYPE="image/jpeg" SEQ="27">
+        <mets:FLocat LOCTYPE="URL" xlink:href="https://static.projektemacher.org/kinderbuecher/post/vom-jochen-der-nicht-aufraumen-wollte/page024/full/full/0/default.jpg"/>
+      </mets:file>
+      <mets:file ID="file-page025" MIMETYPE="image/jpeg" SEQ="28">
+        <mets:FLocat LOCTYPE="URL" xlink:href="https://static.projektemacher.org/kinderbuecher/post/vom-jochen-der-nicht-aufraumen-wollte/page025/full/full/0/default.jpg"/>
+      </mets:file>
+      <mets:file ID="file-page026" MIMETYPE="image/jpeg" SEQ="29">
+        <mets:FLocat LOCTYPE="URL" xlink:href="https://static.projektemacher.org/kinderbuecher/post/vom-jochen-der-nicht-aufraumen-wollte/page026/full/full/0/default.jpg"/>
+      </mets:file>
+      <mets:file ID="file-end-recto" MIMETYPE="image/jpeg" SEQ="30">
+        <mets:FLocat LOCTYPE="URL" xlink:href="https://static.projektemacher.org/kinderbuecher/post/vom-jochen-der-nicht-aufraumen-wollte/end-recto/full/full/0/default.jpg"/>
+      </mets:file>
+      <mets:file ID="file-end" MIMETYPE="image/jpeg" SEQ="31">
+        <mets:FLocat LOCTYPE="URL" xlink:href="https://static.projektemacher.org/kinderbuecher/post/vom-jochen-der-nicht-aufraumen-wollte/end/full/full/0/default.jpg"/>
+      </mets:file>
+    </mets:fileGrp>
+  </mets:fileSec>
+  <mets:structMap TYPE="physical">
+    <mets:div TYPE="monograph" LABEL="Vom Jochen, der nicht aufräumen wollte" DMDID="dmd-1">
+      <mets:div TYPE="page" ID="phys-front" LABEL="Vorderansicht" ORDER="1">
+        <mets:fptr FILEID="file-front"/>
+      </mets:div>
+      <mets:div TYPE="page" ID="phys-front-verso" LABEL="uncounted" ORDER="2">
+        <mets:fptr FILEID="file-front-verso"/>
+      </mets:div>
+      <mets:div TYPE="page" ID="phys-title" LABEL="uncounted" ORDER="3">
+        <mets:fptr FILEID="file-title"/>
+      </mets:div>
+      <mets:div TYPE="page" ID="phys-page001" LABEL="uncounted" ORDER="4">
+        <mets:fptr FILEID="file-page001"/>
+      </mets:div>
+      <mets:div TYPE="page" ID="phys-page002" LABEL="uncounted" ORDER="5">
+        <mets:fptr FILEID="file-page002"/>
+      </mets:div>
+      <mets:div TYPE="page" ID="phys-page003" LABEL="uncounted" ORDER="6">
+        <mets:fptr FILEID="file-page003"/>
+      </mets:div>
+      <mets:div TYPE="page" ID="phys-page004" LABEL="uncounted" ORDER="7">
+        <mets:fptr FILEID="file-page004"/>
+      </mets:div>
+      <mets:div TYPE="page" ID="phys-page005" LABEL="uncounted" ORDER="8">
+        <mets:fptr FILEID="file-page005"/>
+      </mets:div>
+      <mets:div TYPE="page" ID="phys-page006" LABEL="uncounted" ORDER="9">
+        <mets:fptr FILEID="file-page006"/>
+      </mets:div>
+      <mets:div TYPE="page" ID="phys-page007" LABEL="uncounted" ORDER="10">
+        <mets:fptr FILEID="file-page007"/>
+      </mets:div>
+      <mets:div TYPE="page" ID="phys-page008" LABEL="uncounted" ORDER="11">
+        <mets:fptr FILEID="file-page008"/>
+      </mets:div>
+      <mets:div TYPE="page" ID="phys-page009" LABEL="uncounted" ORDER="12">
+        <mets:fptr FILEID="file-page009"/>
+      </mets:div>
+      <mets:div TYPE="page" ID="phys-page010" LABEL="uncounted" ORDER="13">
+        <mets:fptr FILEID="file-page010"/>
+      </mets:div>
+      <mets:div TYPE="page" ID="phys-page011" LABEL="uncounted" ORDER="14">
+        <mets:fptr FILEID="file-page011"/>
+      </mets:div>
+      <mets:div TYPE="page" ID="phys-page012" LABEL="uncounted" ORDER="15">
+        <mets:fptr FILEID="file-page012"/>
+      </mets:div>
+      <mets:div TYPE="page" ID="phys-page013" LABEL="uncounted" ORDER="16">
+        <mets:fptr FILEID="file-page013"/>
+      </mets:div>
+      <mets:div TYPE="page" ID="phys-page014" LABEL="uncounted" ORDER="17">
+        <mets:fptr FILEID="file-page014"/>
+      </mets:div>
+      <mets:div TYPE="page" ID="phys-page015" LABEL="uncounted" ORDER="18">
+        <mets:fptr FILEID="file-page015"/>
+      </mets:div>
+      <mets:div TYPE="page" ID="phys-page016" LABEL="uncounted" ORDER="19">
+        <mets:fptr FILEID="file-page016"/>
+      </mets:div>
+      <mets:div TYPE="page" ID="phys-page017" LABEL="uncounted" ORDER="20">
+        <mets:fptr FILEID="file-page017"/>
+      </mets:div>
+      <mets:div TYPE="page" ID="phys-page018" LABEL="uncounted" ORDER="21">
+        <mets:fptr FILEID="file-page018"/>
+      </mets:div>
+      <mets:div TYPE="page" ID="phys-page019" LABEL="uncounted" ORDER="22">
+        <mets:fptr FILEID="file-page019"/>
+      </mets:div>
+      <mets:div TYPE="page" ID="phys-page020" LABEL="uncounted" ORDER="23">
+        <mets:fptr FILEID="file-page020"/>
+      </mets:div>
+      <mets:div TYPE="page" ID="phys-page021" LABEL="uncounted" ORDER="24">
+        <mets:fptr FILEID="file-page021"/>
+      </mets:div>
+      <mets:div TYPE="page" ID="phys-page022" LABEL="uncounted" ORDER="25">
+        <mets:fptr FILEID="file-page022"/>
+      </mets:div>
+      <mets:div TYPE="page" ID="phys-page023" LABEL="uncounted" ORDER="26">
+        <mets:fptr FILEID="file-page023"/>
+      </mets:div>
+      <mets:div TYPE="page" ID="phys-page024" LABEL="uncounted" ORDER="27">
+        <mets:fptr FILEID="file-page024"/>
+      </mets:div>
+      <mets:div TYPE="page" ID="phys-page025" LABEL="uncounted" ORDER="28">
+        <mets:fptr FILEID="file-page025"/>
+      </mets:div>
+      <mets:div TYPE="page" ID="phys-page026" LABEL="uncounted" ORDER="29">
+        <mets:fptr FILEID="file-page026"/>
+      </mets:div>
+      <mets:div TYPE="page" ID="phys-end-recto" LABEL="uncounted" ORDER="30">
+        <mets:fptr FILEID="file-end-recto"/>
+      </mets:div>
+      <mets:div TYPE="page" ID="phys-end" LABEL="uncounted" ORDER="31">
+        <mets:fptr FILEID="file-end"/>
+      </mets:div>
+    </mets:div>
+  </mets:structMap>
+  <mets:structMap TYPE="logical">
+    <mets:div TYPE="monograph" LABEL="Vom Jochen, der nicht aufräumen wollte" DMDID="dmd-1">
+            <mets:div TYPE="chapter" LABEL="Umschlag">
+        <mets:mptr LOCTYPE="OTHER" OTHERLOCTYPE="#phys-front"/>
+      </mets:div>
+      <mets:div TYPE="chapter" LABEL="Vorsatz">
+        <mets:mptr LOCTYPE="OTHER" OTHERLOCTYPE="#phys-front-verso"/>
+      </mets:div>
+      <mets:div TYPE="chapter" LABEL="Vom Jochen, der nicht aufräumen wollte">
+        <mets:mptr LOCTYPE="OTHER" OTHERLOCTYPE="#phys-title"/>
+      </mets:div>
+      <mets:div TYPE="chapter" LABEL="Bildseite (ohne Text): Die Spielsachen machen sich auf den Weg">
+        <mets:mptr LOCTYPE="OTHER" OTHERLOCTYPE="#phys-page008"/>
+      </mets:div>
+      <mets:div TYPE="chapter" LABEL="Bildseite (ohne Text): Ankunft der Spielsachen bei den Nachbarskindern">
+        <mets:mptr LOCTYPE="OTHER" OTHERLOCTYPE="#phys-page011"/>
+      </mets:div>
+      <mets:div TYPE="chapter" LABEL="Bildseite (ohne Text): Die Kinder räumen die reparierten Spielsachen ins Regal">
+        <mets:mptr LOCTYPE="OTHER" OTHERLOCTYPE="#phys-page024"/>
+      </mets:div>
+      <mets:div TYPE="chapter" LABEL="Nachsatz">
+        <mets:mptr LOCTYPE="OTHER" OTHERLOCTYPE="#phys-end-recto"/>
+      </mets:div>
+      <mets:div TYPE="chapter" LABEL="Rückendeckel">
+        <mets:mptr LOCTYPE="OTHER" OTHERLOCTYPE="#phys-end"/>
+      </mets:div>
+    </mets:div>
+  </mets:structMap>
+</mets:mets>
